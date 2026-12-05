@@ -1,0 +1,20 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Editor from '../components/Editor.astro';
+import Article from '../components/Article.astro';
+import Footer from '../components/Footer.astro';
+import { languages } from '../data/languages.js';
+import { getUI } from '../data/ui.js';
+
+const language = languages.find((l) => l.slug === 'hindi');
+const ui = getUI(language);
+---
+<Layout
+  language={language}
+  title="Soft Hindi - English to Hindi Typing Online | फोनेटिक देवनागरी टाइपिंग टूल"
+  description="मुफ्त ऑनलाइन अंग्रेजी से हिंदी टाइपिंग टूल। अंग्रेजी अक्षरों में टाइप करें और शुद्ध देवनागरी हिंदी में परिवर्तित करें। ऑटो-सेव, वर्ड काउंटर और संपूर्ण हिंदी टाइपिंग गाइड।"
+>
+  <Editor language={language} ui={ui} />
+  <Article />
+  <Footer ui={ui} />
+</Layout>

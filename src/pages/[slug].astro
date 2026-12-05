@@ -1,0 +1,22 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Editor from '../components/Editor.astro';
+import LanguageArticle from '../components/LanguageArticle.astro';
+import Footer from '../components/Footer.astro';
+import { otherLanguages } from '../data/languages.js';
+import { getUI } from '../data/ui.js';
+
+export function getStaticPaths() {
+  return otherLanguages.map((l) => ({ params: { slug: l.path }, props: { language: l } }));
+}
+
+const { language } = Astro.props;
+const ui = getUI(language);
+const title = `English to ${language.name} Typing Online – Free Phonetic ${language.native} Keyboard | SoftHindi.in`;
+const description = `Free online English to ${language.name} typing tool. Type in English letters and get ${language.name} (${language.native}) text instantly. No install, auto-save, word counter and a complete ${language.name} typing guide.`;
+---
+<Layout language={language} title={title} description={description}>
+  <Editor language={language} ui={ui} />
+  <LanguageArticle language={language} />
+  <Footer ui={ui} />
+</Layout>
