@@ -14,3 +14,6 @@ npm run build
 4. `main` branch par push karein; `.github/workflows/deploy.yml` khud build + deploy karega.
 
 Custom domain ke liye `public/CNAME` file banayein, usme sirf domain likhein (jaise `softhindi.in`).
+
+## Lock file
+Pehli deploy par workflow khud `package-lock.json` bana ke repo mein commit kar dega. Locally `npm install` chalane par bhi ban jati hai.
