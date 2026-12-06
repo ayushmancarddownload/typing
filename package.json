@@ -2,12 +2,11 @@
   "name": "hindi-typing-tool",
   "type": "module",
   "version": "1.0.0",
-  "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview"
-  },
+  "private": true,
+  "scripts": { "dev": "astro dev", "build": "astro build", "preview": "astro preview" },
   "dependencies": {
+    "@fontsource/baloo-2": "^5.3.0",
+    "@fontsource/hind": "^5.3.0",
     "astro": "^5.0.0"
   }
 }

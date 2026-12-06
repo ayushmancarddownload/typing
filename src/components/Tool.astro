@@ -1,0 +1,171 @@
+---
+---
+<section id="tool" class="card tool">
+  <div class="tabs" role="tablist" aria-label="Tool mode">
+    <button type="button" class="tab-btn active" data-mode="type" role="tab" aria-selected="true">English → Hindi Typing</button>
+    <button type="button" class="tab-btn" data-mode="translate" role="tab" aria-selected="false">Hindi → English</button>
+  </div>
+  <p class="hint" id="hint">Roman letters me likhiye (jaise <b>namaste</b>) aur space dabaiye — word apne aap Hindi me badal jayega.</p>
+  <div class="editor-grid">
+    <textarea id="input" class="editor" rows="9" placeholder="Yahan type karein... (e.g. main aaj school ja raha hoon)" spellcheck="false" aria-label="Typing box"></textarea>
+    <textarea id="output" class="editor hidden" rows="9" placeholder="English translation yahan dikhega..." readonly aria-label="English output"></textarea>
+  </div>
+  <div class="toolbar">
+    <button type="button" class="btn amber" id="translate-btn" hidden>Translate to English</button>
+    <button type="button" class="btn" id="copy-btn">Copy</button>
+    <button type="button" class="btn" id="download-btn">Download .txt</button>
+    <button type="button" class="btn danger" id="clear-btn">Clear</button>
+    <span class="counter" id="counter">0 words • 0 characters</span>
+  </div>
+  <div class="tipbar">
+    <span><strong>Tip:</strong> Space / Enter / punctuation dabate hi word convert hota hai. Galat word par <kbd>Ctrl</kbd>+<kbd>Z</kbd> dabayein.</span>
+    <span class="status"><i></i><span id="status">Ready</span></span>
+  </div>
+</section>
+
+<script>
+    const $ = (id) => document.getElementById(id);
+    const input = $("input"), output = $("output"), statusEl = $("status"), counter = $("counter");
+    const tBtn = $("translate-btn"), hint = $("hint");
+    let mode = "type";
+
+    /* Toast */
+    let toastTimer;
+    function toast(msg) {
+      const c = $("toast-container");
+      c.innerHTML = "";
+      const t = document.createElement("div");
+      t.className = "toast";
+      t.textContent = msg;
+      c.appendChild(t);
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { c.innerHTML = ""; }, 2000);
+    }
+    const setStatus = (s) => { statusEl.textContent = s; };
+
+    /* Counter */
+    function updateCounter() {
+      const v = (mode === "type" ? input.value : output.value);
+      const words = v.trim() ? v.trim().split(/\s+/).length : 0;
+      counter.textContent = words + " words \u2022 " + v.length + " characters";
+    }
+
+    /* Tabs */
+    document.querySelectorAll(".tab-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        mode = b.dataset.mode;
+        document.querySelectorAll(".tab-btn").forEach((x) => {
+          const on = x === b;
+          x.classList.toggle("active", on);
+          x.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        const tr = mode === "translate";
+        output.classList.toggle("hidden", !tr);
+        tBtn.hidden = !tr;
+        input.placeholder = tr ? "Yahan Hindi text paste ya type karein..." : "Yahan type karein... (e.g. main aaj school ja raha hoon)";
+        hint.innerHTML = tr
+          ? "Hindi text paste karein aur <b>Translate to English</b> dabayein."
+          : "Roman letters me likhiye (jaise <b>namaste</b>) aur space dabaiye &mdash; word apne aap Hindi me badal jayega.";
+        updateCounter();
+      });
+    });
+
+    /* English -> Hindi transliteration (Google Input Tools) */
+    async function transliterate(word) {
+      const url = "https://inputtools.google.com/request?text=" + encodeURIComponent(word) +
+        "&itc=hi-t-i0-und&num=1&cp=0&cs=1&ie=utf-8&oe=utf-8&app=demopage";
+      const res = await fetch(url);
+      const data = await res.json();
+      if (data[0] === "SUCCESS" && data[1] && data[1][0] && data[1][0][1][0]) return data[1][0][1][0];
+      return word;
+    }
+
+    input.addEventListener("input", async () => {
+      updateCounter();
+      if (mode !== "type") return;
+      const pos = input.selectionStart;
+      const val = input.value;
+      if (!/[\s.,!?;:]$/.test(val.slice(0, pos))) return;
+      const before = val.slice(0, pos - 1);
+      const m = before.match(/[A-Za-z]+$/);
+      if (!m) return;
+      const word = m[0];
+      const start = before.length - word.length;
+      try {
+        setStatus("Converting...");
+        const hi = await transliterate(word);
+        if (input.value.substr(start, word.length) !== word) { setStatus("Ready"); return; }
+        const cur = input.selectionStart;
+        input.value = input.value.slice(0, start) + hi + input.value.slice(start + word.length);
+        const np = cur + (hi.length - word.length);
+        input.setSelectionRange(np, np);
+        setStatus("Ready");
+        updateCounter();
+      } catch (e) {
+        setStatus("Network error");
+      }
+    });
+
+    /* Hindi -> English (MyMemory) */
+    function chunkText(text) {
+      const parts = text.split(/(?<=[\u0964.!?\n])/);
+      const out = [];
+      let cur = "";
+      for (const p of parts) {
+        if ((cur + p).length > 450) { if (cur) out.push(cur); cur = p; } else cur += p;
+      }
+      if (cur) out.push(cur);
+      return out.filter((c) => c.trim());
+    }
+
+    tBtn.addEventListener("click", async () => {
+      const text = input.value.trim();
+      if (!text) { toast("Pehle Hindi text likhiye"); return; }
+      tBtn.disabled = true;
+      setStatus("Translating...");
+      try {
+        const results = [];
+        for (const c of chunkText(text)) {
+          const r = await fetch("https://api.mymemory.translated.net/get?q=" + encodeURIComponent(c) + "&langpair=hi|en");
+          const d = await r.json();
+          results.push(d.responseData && d.responseData.translatedText ? d.responseData.translatedText : c);
+        }
+        output.value = results.join(" ");
+        setStatus("Done");
+      } catch (e) {
+        setStatus("Network error");
+        toast("Translation failed, try again");
+      }
+      tBtn.disabled = false;
+      updateCounter();
+    });
+
+    /* Actions */
+    const activeBox = () => (mode === "type" ? input : output);
+
+    $("copy-btn").addEventListener("click", async () => {
+      const v = activeBox().value;
+      if (!v) { toast("Kuch likha nahi hai"); return; }
+      try { await navigator.clipboard.writeText(v); }
+      catch (e) { activeBox().select(); document.execCommand("copy"); }
+      toast("Copied!");
+    });
+
+    $("download-btn").addEventListener("click", () => {
+      const v = activeBox().value;
+      if (!v) { toast("Kuch likha nahi hai"); return; }
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([v], { type: "text/plain;charset=utf-8" }));
+      a.download = mode === "type" ? "hindi-text.txt" : "english-translation.txt";
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+
+    $("clear-btn").addEventListener("click", () => {
+      input.value = "";
+      output.value = "";
+      setStatus("Ready");
+      updateCounter();
+      input.focus();
+    });
+</script>

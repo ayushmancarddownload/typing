@@ -1,0 +1,14 @@
+{
+  "name": "HindiTyping",
+  "domain": "yourdomain.in",
+  "tagline": "Free Online Hindi Typing Tool & Hindi to English Translator",
+  "heroTitle": "हिंदी टाइपिंग टूल",
+  "heroSub": "English letters me likhiye, Hindi apne aap ban jayegi. Hindi se English translate bhi karein.",
+  "description": "Free online Hindi typing tool. Type in English letters and get Hindi text instantly, or translate Hindi to English. Copy, download and use anywhere.",
+  "nav": [
+    { "label": "Typing Tool", "href": "#tool" },
+    { "label": "Guide", "href": "#guide" }
+  ],
+  "adsense": { "client": "" },
+  "contactEmail": "support@yourdomain.in"
+}

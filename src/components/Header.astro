@@ -1,0 +1,12 @@
+---
+import site from '../data/site.json';
+import Logo from './Logo.astro';
+---
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#tool" aria-label={`${site.name} Home`}><Logo />{site.name}</a>
+    <nav class="nav" aria-label="Main menu">
+      <ul>{site.nav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}</ul>
+    </nav>
+  </div>
+</header>
