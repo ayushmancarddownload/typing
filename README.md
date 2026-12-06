@@ -19,3 +19,9 @@ npm run build
 - `src/components/Article.astro` -> neeche wala 1500+ word ka post
 - `src/components/Tool.astro` -> typing box + tool ka JS
 - `src/styles/global.css` -> colors `:root` me
+
+## Languages (alag alag file)
+- Data: `src/data/languages.json` (naam, Google Input code `itc`, translate pair, hero text, SEO title)
+- Pages: `src/pages/index.astro` (Hindi), `telugu-typing.astro`, `tamil-typing.astro`, `nepali-typing.astro`
+- Articles: `src/components/articles/Hindi.astro`, `Telugu.astro`, `Tamil.astro`, `Nepali.astro`
+- Nayi language: languages.json me entry + `src/pages/xxx-typing.astro` + article file banao, aur `site.json` ke `nav` me link daalo.

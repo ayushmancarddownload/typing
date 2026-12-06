@@ -1,0 +1,16 @@
+---
+import Base from './Base.astro';
+import Tool from '../components/Tool.astro';
+import langs from '../data/languages.json';
+const { lang } = Astro.props;
+const L = langs[lang];
+---
+<Base title={L.title} description={L.description}>
+  <section class="hero">
+    <div class="wrap"><h1>{L.heroTitle}</h1><p>{L.heroSub}</p></div>
+  </section>
+  <main class="wrap main">
+    <Tool lang={lang} />
+    <slot />
+  </main>
+</Base>

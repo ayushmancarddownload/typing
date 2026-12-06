@@ -1,15 +1,5 @@
 ---
-import Base from '../layouts/Base.astro';
-import Tool from '../components/Tool.astro';
-import Article from '../components/Article.astro';
-import site from '../data/site.json';
+import Page from '../layouts/Page.astro';
+import Article from '../components/articles/Hindi.astro';
 ---
-<Base title="Hindi Typing Tool - Type Hindi Online & Translate Hindi to English">
-  <section class="hero">
-    <div class="wrap"><h1>{site.heroTitle}</h1><p>{site.heroSub}</p></div>
-  </section>
-  <main class="wrap main">
-    <Tool />
-    <Article />
-  </main>
-</Base>
+<Page lang="hindi"><Article /></Page>
