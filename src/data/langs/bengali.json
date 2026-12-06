@@ -1,0 +1,58 @@
+{
+ "intro": "Bengali is typed here with the English keyboard: write \"ami bhalo achi\" and it becomes \"আমি ভালো আছি\". The tool is useful for students in West Bengal and Bangladesh, writers, and anyone who wants Bengali text without installing a keyboard.",
+ "about": "Bengali (Bangla) is spoken by over 230 million people, mainly in Bangladesh and the Indian states of West Bengal, Tripura and Assam. It is written in the Bengali script, which has no capital letters and joins consonants into conjuncts.",
+ "tips": "Use \"aa\" for আ, \"i\" for ই and \"ee\" for ঈ, \"u\" for উ and \"oo\" for ঊ. The sound \"o\" often gives অ or ও, so try both when a word looks wrong. Use \"sh\" for শ, \"Sh\" for ষ and \"s\" for স. Aspirates take an h, as in \"kh\" for খ and \"bh\" for ভ. Capital T, D and N usually give the retroflex ট, ড and ণ, while lowercase gives ত, দ and ন. For the nasal ং type \"ng\" at the end of a word, for example \"bangla\" gives \"বাংলা\".",
+ "users": "Students writing assignments and letters, bloggers and journalists, online sellers writing product descriptions in Bangla, and families sharing greetings for Pohela Boishakh and Durga Puja.",
+ "words": [
+  [
+   "nomoskar",
+   "নমস্কার",
+   "greeting"
+  ],
+  [
+   "dhonnobad",
+   "ধন্যবাদ",
+   "thank you"
+  ],
+  [
+   "bhalo achi",
+   "ভালো আছি",
+   "I am fine"
+  ],
+  [
+   "amar nam",
+   "আমার নাম",
+   "my name"
+  ],
+  [
+   "bangla",
+   "বাংলা",
+   "Bengali"
+  ],
+  [
+   "kolkata",
+   "কলকাতা",
+   "Kolkata"
+  ],
+  [
+   "jol",
+   "জল",
+   "water"
+  ],
+  [
+   "tomake bhalobashi",
+   "তোমাকে ভালোবাসি",
+   "I love you"
+  ]
+ ],
+ "faq": [
+  [
+   "Can I type Bangladeshi Bengali with this tool?",
+   "Yes. The Bengali script is the same in India and Bangladesh, so the output works for both."
+  ],
+  [
+   "How do I type conjunct letters like ক্ষ?",
+   "Type the sounds in order, for example \"khyamata\" or \"kkh\", and the tool joins them automatically."
+  ]
+ ]
+}

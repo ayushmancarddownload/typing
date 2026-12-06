@@ -25,3 +25,10 @@ npm run build
 - Pages: `src/pages/index.astro` (Hindi), `telugu-typing.astro`, `tamil-typing.astro`, `nepali-typing.astro`
 - Articles: `src/components/articles/Hindi.astro`, `Telugu.astro`, `Tamil.astro`, `Nepali.astro`
 - Nayi language: languages.json me entry + `src/pages/xxx-typing.astro` + article file banao, aur `site.json` ke `nav` me link daalo.
+
+## 12 languages + trust pages (AdSense ke liye)
+- Nayi languages (Bengali, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Urdu, Odia): `src/data/languages.json` + `src/data/langs/<naam>.json` (unique content) ; page template `src/pages/[slug].astro`
+- Pages: About, Contact, Privacy Policy, Terms, Disclaimer, Guides (5), All Languages
+- `sitemap-index.xml`, `robots.txt`, `ads.txt` build me khud ban jate hain
+- AdSense approval ke baad `src/data/site.json` me `adsense.client` ("ca-pub-XXXX") daalo: script + ads.txt dono auto ban jayenge
+- `site.json` me `domain` aur `contactEmail` apne asli domain/email se badlo (privacy policy aur footer me dikhta hai)

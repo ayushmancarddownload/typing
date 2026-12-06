@@ -1,0 +1,142 @@
+[
+ {
+  "slug": "how-to-type-hindi-on-mobile-and-computer",
+  "title": "How to Type Hindi on Mobile and Computer",
+  "desc": "Simple ways to type Hindi on Android, iPhone, Windows and Mac, and when an online typing tool is the easiest option.",
+  "sections": [
+   {
+    "h": "Typing Hindi on an Android phone or iPhone",
+    "p": [
+     "Both Android and iPhone let you add a Hindi keyboard in settings. On Android, open Settings, choose Languages and input, then add Hindi in your keyboard app. On iPhone, go to Settings, General, Keyboard and add Hindi. After that you can switch keyboards with the globe icon.",
+     "Many people prefer the transliteration layout, which lets you type words like \"kaise\" on an English keyboard and shows Hindi suggestions above it. It is the fastest way to start because you already know the letters."
+    ]
+   },
+   {
+    "h": "Typing Hindi on Windows and Mac",
+    "p": [
+     "Windows 10 and 11 include a Hindi phonetic keyboard. Add Hindi in Language settings, then press Windows key plus Space to switch. On a Mac, add Hindi in Keyboard settings and pick the transliteration input source.",
+     "These built-in options work in every app, but they need setup, and the setup is not always possible on a school, office or shared computer."
+    ]
+   },
+   {
+    "h": "When an online tool is easier",
+    "p": [
+     "An online Hindi typing tool needs no setup. Open the page, type in English letters and copy the result. It works on any device with a browser, which makes it ideal for borrowed computers, quick messages and one-time tasks.",
+     "Use the Hindi typing tool on this site, then paste the text into WhatsApp, Word, Google Docs or your website. Because the output is Unicode, it displays correctly everywhere."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "hinglish-spelling-guide-for-better-hindi-typing",
+  "title": "Hinglish Spelling Guide for Better Hindi Typing",
+  "desc": "Learn the spelling rules that make phonetic Hindi typing accurate: long vowels, aspirated letters, nasal sounds and conjuncts.",
+  "sections": [
+   {
+    "h": "Vowels: short and long",
+    "p": [
+     "Use a single letter for a short vowel and a double letter for a long one. \"a\" gives अ and \"aa\" gives आ. \"i\" gives इ and \"ee\" gives ई. \"u\" gives उ and \"oo\" gives ऊ. For example, \"pita\" gives \"पिता\" and \"paani\" gives \"पानी\".",
+     "For ए and ऐ type \"e\" and \"ai\", and for ओ and औ type \"o\" and \"au\". \"Main\" can mean में or मैं depending on the sentence, so check these words after typing."
+    ]
+   },
+   {
+    "h": "Consonants and aspirated sounds",
+    "p": [
+     "Add an h to make an aspirated consonant: kh for ख, gh for घ, chh for छ, th for थ, dh for ध, ph for फ and bh for भ. Compare \"kal\" (कल) with \"khaana\" (खाना).",
+     "Capital letters often help with the retroflex sounds. T and D give ट and ड, while t and d give त and द. Use sh for श and s for स."
+    ]
+   },
+   {
+    "h": "Nasal sounds and conjuncts",
+    "p": [
+     "Type n or m before a consonant for the anusvara, as in \"hindi\" (हिंदी) and \"sampark\" (संपर्क). For the chandrabindu sound, words like \"hoon\" and \"yahaan\" usually produce the correct form.",
+     "Conjuncts form when you type the sounds together: \"prem\" gives प्रेम and \"vidyalay\" gives विद्यालय. Always add a space after each word, because that is when the tool converts it."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "unicode-vs-krutidev-fonts-explained",
+  "title": "Unicode vs Krutidev Fonts: What Is the Difference?",
+  "desc": "Understand why Unicode Hindi is the modern standard and why old font-based text like Krutidev causes problems online.",
+  "sections": [
+   {
+    "h": "What is Krutidev?",
+    "p": [
+     "Krutidev is a font-based system built for the Remington typing layout. The characters you see are not really Hindi letters; they are English characters drawn as Hindi shapes by the font. If the reader does not have the Krutidev font, the text looks like random symbols.",
+     "It is still used in some offices and typing exams, which is why many people know it."
+    ]
+   },
+   {
+    "h": "What is Unicode?",
+    "p": [
+     "Unicode gives every Hindi letter its own universal code. Any device that supports Hindi can display Unicode text, with no special font. Search engines can also read it, so your content can be found on Google.",
+     "Phones, social networks, websites and modern office software all expect Unicode."
+    ]
+   },
+   {
+    "h": "Which should you use?",
+    "p": [
+     "Use Unicode for anything you publish or share online: websites, blogs, WhatsApp, emails and social media posts. Use Krutidev only when an exam or an old office system specifically requires it.",
+     "The typing tools on this site produce Unicode, so the text you copy will work everywhere."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "how-phonetic-transliteration-typing-works",
+  "title": "How Phonetic Transliteration Typing Works",
+  "desc": "A simple explanation of how typing English letters can produce Hindi, Tamil, Telugu and other scripts.",
+  "sections": [
+   {
+    "h": "Transliteration vs translation",
+    "p": [
+     "Transliteration writes the sound of a word in a different script. When you type \"kitab\" and see \"किताब\", nothing has been translated; the same word is just shown in Devanagari. Translation would change the meaning into another language, such as turning \"किताब\" into \"book\".",
+     "This difference matters because a typing tool needs you to spell words as they sound in your language."
+    ]
+   },
+   {
+    "h": "How the conversion happens",
+    "p": [
+     "A transliteration engine holds a large dictionary of words and their common spellings. When you finish a word, it looks for the most likely match in the target script. It also uses rules for vowels, consonants and conjuncts when a word is not in the dictionary.",
+     "That is why a smart engine is more accurate than a simple letter-by-letter table, and why you sometimes need to adjust the spelling slightly."
+    ]
+   },
+   {
+    "h": "Why a space or punctuation mark triggers it",
+    "p": [
+     "The tool waits until you finish a word, because the right Hindi spelling depends on the whole word and not on single letters. Pressing space, Enter or a punctuation mark tells it the word is complete.",
+     "If the first guess is wrong, press Ctrl+Z to restore your English letters and try another spelling."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "tips-to-improve-typing-speed-in-indian-languages",
+  "title": "Tips to Improve Typing Speed in Indian Languages",
+  "desc": "Practical tips to type Hindi, Tamil, Telugu and other Indian languages faster and with fewer mistakes.",
+  "sections": [
+   {
+    "h": "Learn the common words first",
+    "p": [
+     "Start with the most common words in your language: greetings, pronouns, verbs like \"is\" and \"going\", and question words. Once you know their phonetic spelling, you will type most sentences without stopping.",
+     "Make a short personal list of words that were converted wrongly and the spelling that fixed them."
+    ]
+   },
+   {
+    "h": "Type whole sentences, not single words",
+    "p": [
+     "Write full sentences to build rhythm. Practise with a diary entry, a message to a friend or a paragraph from a book. Ten minutes a day gives better results than one long session each week.",
+     "Keep your eyes on the screen and fix errors after finishing the sentence, not after each word."
+    ]
+   },
+   {
+    "h": "Use the right tool for the job",
+    "p": [
+     "Use phonetic typing for everyday writing and messages. If you are preparing for a typing test, practise on the exact layout of the exam, such as Inscript or Remington, because the keys are completely different.",
+     "Proofread once at the end. Many Indian languages have words that sound alike but are written differently."
+    ]
+   }
+  ]
+ }
+]

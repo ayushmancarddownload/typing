@@ -1,0 +1,58 @@
+{
+ "intro": "Type Gujarati with plain English letters. Write \"kem cho majama\" and the tool shows \"કેમ છો મજામાં\". It is a quick way to write Gujarati messages, assignments and posts without a Gujarati keyboard.",
+ "about": "Gujarati is spoken by about 60 million people, mostly in Gujarat, Mumbai and the global Gujarati diaspora. Its script has no top line (shirorekha), which makes it look rounder and simpler than Devanagari.",
+ "tips": "Use \"aa\" for આ, \"ee\" for ઈ and \"oo\" for ઊ. For the common ending sounds, type \"chhe\" for \"છે\" and \"chho\" for \"છો\". Use \"ch\" for ચ and \"chh\" for છ. Capital T and D give the hard sounds ટ and ડ, and \"gn\" or \"gya\" gives જ્ઞ. Gujarati writes the nasal sound with a dot, so \"hu\" and \"hun\" may give different forms; try both.",
+ "users": "Students, shopkeepers and traders who write Gujarati bills and messages, bloggers and YouTubers, and families who send greetings for Navratri, Uttarayan and Diwali.",
+ "words": [
+  [
+   "kem cho",
+   "કેમ છો",
+   "how are you"
+  ],
+  [
+   "aabhar",
+   "આભાર",
+   "thank you"
+  ],
+  [
+   "majama",
+   "મજામાં",
+   "doing well"
+  ],
+  [
+   "maru naam",
+   "મારું નામ",
+   "my name"
+  ],
+  [
+   "gujarat",
+   "ગુજરાત",
+   "Gujarat"
+  ],
+  [
+   "ahmedabad",
+   "અમદાવાદ",
+   "Ahmedabad"
+  ],
+  [
+   "pani",
+   "પાણી",
+   "water"
+  ],
+  [
+   "shubh prabhat",
+   "શુભ પ્રભાત",
+   "good morning"
+  ]
+ ],
+ "faq": [
+  [
+   "Does the tool support Gujarati numerals?",
+   "The tool converts words. Type digits normally and they stay as they are."
+  ],
+  [
+   "Why is chhe typed with chh?",
+   "In Gujarati \"છ\" is a single aspirated sound, and \"chh\" is the standard phonetic spelling for it."
+  ]
+ ]
+}

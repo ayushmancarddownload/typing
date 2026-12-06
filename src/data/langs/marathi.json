@@ -1,0 +1,58 @@
+{
+ "intro": "Marathi is written in Devanagari, the same script as Hindi, but with its own vocabulary and spellings. Type \"majha naav rahul aahe\" and get \"माझं नाव राहुल आहे\" instantly, with no Marathi keyboard needed.",
+ "about": "Marathi is the official language of Maharashtra and is spoken by more than 80 million people. It has a rich literary history that includes saints like Dnyaneshwar and Tukaram, and it uses the Devanagari script with a few extra letters such as ळ.",
+ "tips": "Use \"aa\" for आ, \"ee\" for ई and \"oo\" for ऊ. The letter ळ is typed as \"L\" in many words, such as \"kaLa\" for \"काळा\". Marathi often uses the half sounds in endings, so type \"aahe\" for \"आहे\" and \"nahi\" for \"नाही\". Use \"dnya\" or \"gya\" for ज्ञ, and capital T and D for the hard sounds ट and ड. Review each sentence once, because many Marathi words look like Hindi words but are spelled differently.",
+ "users": "School and college students in Maharashtra, Marathi bloggers and news writers, government job applicants who fill Marathi forms, and families sharing wishes for Ganesh Chaturthi and Gudi Padwa.",
+ "words": [
+  [
+   "namaskar",
+   "नमस्कार",
+   "greeting"
+  ],
+  [
+   "dhanyavad",
+   "धन्यवाद",
+   "thank you"
+  ],
+  [
+   "kasa kay",
+   "कसं काय",
+   "how are you"
+  ],
+  [
+   "majha naav",
+   "माझं नाव",
+   "my name"
+  ],
+  [
+   "maharashtra",
+   "महाराष्ट्र",
+   "Maharashtra"
+  ],
+  [
+   "pune",
+   "पुणे",
+   "Pune"
+  ],
+  [
+   "aai",
+   "आई",
+   "mother"
+  ],
+  [
+   "shubh sakal",
+   "शुभ सकाळ",
+   "good morning"
+  ]
+ ],
+ "faq": [
+  [
+   "Is Marathi typing different from Hindi typing?",
+   "The script is the same, but the vocabulary and spellings differ. This page is tuned for Marathi words."
+  ],
+  [
+   "How do I type ळ?",
+   "Type a capital L, for example \"kaLa\" gives \"काळा\"."
+  ]
+ ]
+}

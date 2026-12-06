@@ -1,0 +1,58 @@
+{
+ "intro": "This Punjabi typing tool writes Gurmukhi for you. Type \"sat sri akal\" and get \"ਸਤ ਸ੍ਰੀ ਅਕਾਲ\". Use it for Punjabi messages, school work, posts and documents without installing a Gurmukhi keyboard.",
+ "about": "Punjabi is spoken by more than 100 million people in Punjab (India and Pakistan) and across the world. In India it is written in Gurmukhi, which was standardised by the second Sikh Guru, Guru Angad Dev Ji.",
+ "tips": "Use \"aa\" for ਆ, \"ee\" for ਈ and \"oo\" for ਊ. The vowel carriers ਅ, ੲ and ੳ appear at the start of words, and the tool chooses them from your spelling, so \"ik\" gives \"ਇੱਕ\". Doubled letters such as \"kk\" give the gemination mark, for example \"ikk\" for \"ਇੱਕ\". Type \"n\" before a consonant for the nasal sign, as in \"punjab\" for \"ਪੰਜਾਬ\", and \"ch\" for ਚ and \"chh\" for ਛ.",
+ "users": "Students and teachers in Punjab, gurdwara and community committees preparing notices, Punjabi singers and lyricists, bloggers, and families sharing Baisakhi and Lohri wishes.",
+ "words": [
+  [
+   "sat sri akal",
+   "ਸਤ ਸ੍ਰੀ ਅਕਾਲ",
+   "greeting"
+  ],
+  [
+   "dhanvad",
+   "ਧੰਨਵਾਦ",
+   "thank you"
+  ],
+  [
+   "tusi kiven ho",
+   "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ",
+   "how are you"
+  ],
+  [
+   "punjab",
+   "ਪੰਜਾਬ",
+   "Punjab"
+  ],
+  [
+   "amritsar",
+   "ਅੰਮ੍ਰਿਤਸਰ",
+   "Amritsar"
+  ],
+  [
+   "mera naam",
+   "ਮੇਰਾ ਨਾਮ",
+   "my name"
+  ],
+  [
+   "pani",
+   "ਪਾਣੀ",
+   "water"
+  ],
+  [
+   "maa",
+   "ਮਾਂ",
+   "mother"
+  ]
+ ],
+ "faq": [
+  [
+   "Does this tool write Gurmukhi or Shahmukhi?",
+   "It writes Gurmukhi, the script used for Punjabi in India."
+  ],
+  [
+   "Why does a doubled letter change the result?",
+   "Gurmukhi marks doubled sounds with a special sign, so typing the letter twice helps the tool produce it."
+  ]
+ ]
+}

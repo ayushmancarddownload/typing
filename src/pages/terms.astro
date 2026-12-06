@@ -1,0 +1,23 @@
+---
+import Simple from '../layouts/Simple.astro';
+import site from '../data/site.json';
+const base = import.meta.env.BASE_URL;
+---
+<Simple title="Terms of Use" description="The terms and conditions for using the free typing and translation tools on this website.">
+<p>Last updated: December 2026</p>
+<p>By using {site.name} ({site.domain}) you agree to these terms. If you do not agree, please do not use the website.</p>
+<h2>Use of the tools</h2>
+<p>The typing and translation tools are provided free for personal and commercial use. You may copy the text you create and use it anywhere. You agree not to misuse the site, attempt to disrupt it, or use automated scripts to send heavy traffic to it.</p>
+<h2>Accuracy</h2>
+<p>Transliteration and machine translation are automatic and may contain mistakes. You are responsible for checking your text before you publish, print or send it, especially for legal, medical, financial or official purposes.</p>
+<h2>Content on the site</h2>
+<p>The articles, guides and design of this website belong to us. You may link to any page. Please do not copy large parts of our articles to publish elsewhere without permission.</p>
+<h2>Third-party services and advertising</h2>
+<p>The tools rely on third-party services, and the site may display advertisements. We are not responsible for the content, availability or policies of third parties.</p>
+<h2>Limitation of liability</h2>
+<p>The website is provided "as is" without warranties. To the extent allowed by law, we are not liable for any loss or damage arising from the use of the tools or from errors in their output.</p>
+<h2>Changes</h2>
+<p>We may update these terms at any time. Continued use of the site means you accept the updated terms.</p>
+<h2>Contact</h2>
+<p>Questions about these terms? Email <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.</p>
+</Simple>

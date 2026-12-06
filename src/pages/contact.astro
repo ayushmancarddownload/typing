@@ -1,0 +1,20 @@
+---
+import Simple from '../layouts/Simple.astro';
+import site from '../data/site.json';
+const base = import.meta.env.BASE_URL;
+---
+<Simple title="Contact Us" description="Contact the team behind the typing tools for feedback, corrections and suggestions.">
+<p>We read every message. Use the email below for feedback, spelling corrections, language requests, business enquiries or privacy questions.</p>
+<h2>Email</h2>
+<p><a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></p>
+<p>We normally reply within 2 to 3 working days.</p>
+<h2>Send a message</h2>
+<form class="cform" action={`mailto:${site.contactEmail}`} method="post" enctype="text/plain">
+  <label>Your name<input type="text" name="name" required /></label>
+  <label>Your email<input type="email" name="email" required /></label>
+  <label>Message<textarea name="message" rows="5" required></textarea></label>
+  <button class="btn" type="submit">Send</button>
+</form>
+<h2>Before you write</h2>
+<p>If a word is converted wrongly, please tell us the language, what you typed and what you expected. This helps us write better tips. For how we handle information, see our <a href={base + 'privacy-policy/'}>Privacy Policy</a>.</p>
+</Simple>

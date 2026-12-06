@@ -1,0 +1,18 @@
+---
+import langs from '../data/languages.json';
+const { exclude = '', heading = 'More Typing Tools' } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const items = Object.entries(langs).filter(([k]) => k !== exclude);
+---
+<section class="card">
+  <h2 class="sec-h">{heading}</h2>
+  <div class="cards">
+    {items.map(([, l]) => (
+      <a class="lcard" href={base + l.path}>
+        <span class="lnative" dir={l.rtl ? 'rtl' : 'ltr'}>{l.native}</span>
+        <span class="lname">{l.name} Typing Tool</span>
+        <span class="lsub">English → {l.name} &amp; {l.name} → English</span>
+      </a>
+    ))}
+  </div>
+</section>

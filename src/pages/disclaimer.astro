@@ -1,0 +1,20 @@
+---
+import Simple from '../layouts/Simple.astro';
+import site from '../data/site.json';
+const base = import.meta.env.BASE_URL;
+---
+<Simple title="Disclaimer" description="Important information about the accuracy of the typing and translation results on this website.">
+<p>Last updated: December 2026</p>
+<h2>General information</h2>
+<p>The tools and articles on {site.name} are provided for general information and convenience. We try to keep everything accurate, but we make no promise that the output or the content is complete, correct or suitable for every purpose.</p>
+<h2>Typing and translation results</h2>
+<p>Conversion from English letters to another script is automatic, and translation is done by machine. Words with similar sounds may be converted differently from what you intended, and translated sentences may lose nuance, idioms or tone. Always read and correct the result.</p>
+<h2>Not professional advice</h2>
+<p>Nothing on this site is legal, medical, financial or professional translation advice. For important documents use a qualified human translator.</p>
+<h2>External links</h2>
+<p>Our pages may link to other websites. We do not control them and are not responsible for their content or privacy practices.</p>
+<h2>Advertising</h2>
+<p>This site may display ads from third parties such as Google AdSense. Ads are labelled and do not affect the results of the tools. See our <a href={base + 'privacy-policy/'}>Privacy Policy</a> for more about cookies.</p>
+<h2>Contact</h2>
+<p>If you find an error, please tell us at <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.</p>
+</Simple>

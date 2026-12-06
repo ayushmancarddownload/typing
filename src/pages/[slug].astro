@@ -1,0 +1,13 @@
+---
+import Page from '../layouts/Page.astro';
+import LangArticle from '../components/LangArticle.astro';
+import langs from '../data/languages.json';
+export function getStaticPaths() {
+  const done = ['hindi', 'telugu', 'tamil', 'nepali'];
+  return Object.entries(langs)
+    .filter(([k]) => !done.includes(k))
+    .map(([k, v]) => ({ params: { slug: v.path.replace(/\/$/, '') }, props: { lang: k } }));
+}
+const { lang } = Astro.props;
+---
+<Page lang={lang}><LangArticle lang={lang} /></Page>

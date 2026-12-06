@@ -5,24 +5,54 @@
   "description": "Free online typing tools for Hindi, Telugu, Tamil and Nepali. Type in English letters, get your language instantly, and translate to English.",
   "nav": [
     {
-      "label": "Hindi",
+      "label": "Typing Tools",
       "path": ""
     },
     {
-      "label": "Telugu",
-      "path": "telugu-typing/"
+      "label": "All Languages",
+      "path": "languages/"
     },
     {
-      "label": "Tamil",
-      "path": "tamil-typing/"
+      "label": "Guides",
+      "path": "guides/"
     },
     {
-      "label": "Nepali",
-      "path": "nepali-typing/"
+      "label": "About",
+      "path": "about/"
+    },
+    {
+      "label": "Contact",
+      "path": "contact/"
     }
   ],
   "adsense": {
     "client": ""
   },
-  "contactEmail": "support@yourdomain.in"
+  "contactEmail": "support@yourdomain.in",
+  "pages": [
+    {
+      "label": "Guides",
+      "path": "guides/"
+    },
+    {
+      "label": "About Us",
+      "path": "about/"
+    },
+    {
+      "label": "Contact Us",
+      "path": "contact/"
+    },
+    {
+      "label": "Privacy Policy",
+      "path": "privacy-policy/"
+    },
+    {
+      "label": "Terms of Use",
+      "path": "terms/"
+    },
+    {
+      "label": "Disclaimer",
+      "path": "disclaimer/"
+    }
+  ]
 }

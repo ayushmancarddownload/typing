@@ -1,0 +1,58 @@
+{
+ "intro": "This Kannada typing tool turns English letters into Kannada script. Type \"namaskara hegiddira\" and get \"ನಮಸ್ಕಾರ ಹೇಗಿದ್ದೀರ\". It needs no Kannada keyboard, so it works on any phone or computer.",
+ "about": "Kannada is the official language of Karnataka and is spoken by about 60 million people. Its round script is closely related to Telugu, and the language has one of the oldest literary traditions in India.",
+ "tips": "Kannada has short and long forms of e and o, so \"e\" gives ಎ and \"ee\" or \"ae\" gives ಏ, while \"o\" gives ಒ and \"oo\" or \"O\" can give ಓ. Use \"aa\" for ಆ and \"ii\" or \"ee\" for ಈ. Capital T, D and N give ಟ, ಡ and ಣ, and \"L\" gives ಳ. Type conjuncts in order: \"karnataka\" gives \"ಕರ್ನಾಟಕ\" and \"vidyarthi\" gives \"ವಿದ್ಯಾರ್ಥಿ\".",
+ "users": "Students in Karnataka, Kannada YouTubers and bloggers, office staff preparing Kannada letters, and families sharing festival wishes for Ugadi and Dasara.",
+ "words": [
+  [
+   "namaskara",
+   "ನಮಸ್ಕಾರ",
+   "greeting"
+  ],
+  [
+   "dhanyavadagalu",
+   "ಧನ್ಯವಾದಗಳು",
+   "thank you"
+  ],
+  [
+   "hegiddira",
+   "ಹೇಗಿದ್ದೀರಾ",
+   "how are you"
+  ],
+  [
+   "karnataka",
+   "ಕರ್ನಾಟಕ",
+   "Karnataka"
+  ],
+  [
+   "bengaluru",
+   "ಬೆಂಗಳೂರು",
+   "Bengaluru"
+  ],
+  [
+   "kannada",
+   "ಕನ್ನಡ",
+   "Kannada"
+  ],
+  [
+   "amma",
+   "ಅಮ್ಮ",
+   "mother"
+  ],
+  [
+   "shubhodaya",
+   "ಶುಭೋದಯ",
+   "good morning"
+  ]
+ ],
+ "faq": [
+  [
+   "Is the Kannada script the same as Telugu?",
+   "No. They look similar because they share a common ancestor, but the letters are different."
+  ],
+  [
+   "How do I type ಳ?",
+   "Use a capital L, for example \"kaLu\" for \"ಕಳು\"."
+  ]
+ ]
+}

@@ -10,7 +10,7 @@ const L = langs[lang];
   </div>
   <p class="hint" id="hint">Roman letters me likhiye (jaise <b>{L.example}</b>) aur space dabaiye — word apne aap {L.name} me badal jayega.</p>
   <div class="editor-grid">
-    <textarea id="input" class="editor" placeholder={L.placeholder} spellcheck="false" aria-label="Typing box"></textarea>
+    <textarea id="input" class="editor" placeholder={L.placeholder} spellcheck="false" dir={L.rtl ? "rtl" : "ltr"} aria-label="Typing box"></textarea>
     <textarea id="output" class="editor hidden" placeholder="English translation yahan dikhega..." readonly aria-label="English output"></textarea>
   </div>
   <div class="toolbar">

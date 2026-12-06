@@ -1,0 +1,16 @@
+---
+import guides from '../data/guides.json';
+const { limit = 99 } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+<section class="card">
+  <h2 class="sec-h">Typing Guides</h2>
+  <div class="cards">
+    {guides.slice(0, limit).map((g) => (
+      <a class="lcard" href={`${base}guides/${g.slug}/`}>
+        <span class="lname">{g.title}</span>
+        <span class="lsub">{g.desc}</span>
+      </a>
+    ))}
+  </div>
+</section>

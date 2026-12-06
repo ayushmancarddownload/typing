@@ -1,0 +1,58 @@
+{
+ "intro": "This Odia typing tool turns English letters into Odia script. Type \"kemiti achhanti\" and you get \"କେମିତି ଅଛନ୍ତି\". You do not need an Odia keyboard or any software.",
+ "about": "Odia (Oriya) is the official language of Odisha and is spoken by about 40 million people. It is one of the classical languages of India, with a rounded script that developed to suit writing on palm leaves.",
+ "tips": "Use \"aa\" for ଆ, \"ee\" for ଈ and \"oo\" for ଊ. Odia separates ଡ଼ and ଢ଼ from ଡ and ଢ, so \"R\" gives ଡ଼ in words like \"odia\" (ଓଡ଼ିଆ). Use \"sh\" for ଶ, \"s\" for ସ and \"Sh\" for ଷ. Capital T, D and N give the hard sounds ଟ, ଡ and ଣ. Conjuncts are formed by typing sounds in order, such as \"bhubaneswar\" for \"ଭୁବନେଶ୍ୱର\".",
+ "users": "Students in Odisha, Odia writers and bloggers, government form fillers, and families sending wishes for Rath Yatra and Raja festival.",
+ "words": [
+  [
+   "namaskar",
+   "ନମସ୍କାର",
+   "greeting"
+  ],
+  [
+   "dhanyabad",
+   "ଧନ୍ୟବାଦ",
+   "thank you"
+  ],
+  [
+   "kemiti achhanti",
+   "କେମିତି ଅଛନ୍ତି",
+   "how are you"
+  ],
+  [
+   "odisha",
+   "ଓଡ଼ିଶା",
+   "Odisha"
+  ],
+  [
+   "bhubaneswar",
+   "ଭୁବନେଶ୍ୱର",
+   "Bhubaneswar"
+  ],
+  [
+   "maa",
+   "ମା",
+   "mother"
+  ],
+  [
+   "pani",
+   "ପାଣି",
+   "water"
+  ],
+  [
+   "odia",
+   "ଓଡ଼ିଆ",
+   "Odia"
+  ]
+ ],
+ "faq": [
+  [
+   "Is Odia the same as Oriya?",
+   "Yes. The official name was changed from Oriya to Odia in 2011."
+  ],
+  [
+   "How do I type ଡ଼?",
+   "Use a capital R, as in \"oRisha\"."
+  ]
+ ]
+}

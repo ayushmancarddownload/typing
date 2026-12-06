@@ -1,0 +1,55 @@
+---
+import langs from '../data/languages.json';
+const { lang } = Astro.props;
+const L = langs[lang];
+const files = import.meta.glob('../data/langs/*.json', { eager: true });
+const D = files[`../data/langs/${lang}.json`].default;
+const N = L.name;
+const faq = [
+  [`Is the ${N} typing tool free?`, 'Yes. It is completely free, with no sign-up and no daily limit.'],
+  [`Do I need to install a ${N} keyboard?`, 'No. Your normal English keyboard is enough on both mobile and computer.'],
+  ...D.faq,
+  ['Does it work offline?', 'No. An internet connection is needed for conversion and translation.']
+];
+const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
+---
+<article class="prose card" id="guide">
+  <h2>Free Online {N} Typing Tool: Type {N} Using English Letters</h2>
+  <p>{D.intro}</p>
+  <p>The page also includes a {N} to English mode, so you can understand a {N} message, notice or paragraph in seconds. There is nothing to install, no account to create and no limit on how much you can type.</p>
+
+  <h2>How to Type {N} Online</h2>
+  <ul>
+    <li>Open the <b>English → {N} Typing</b> tab and click inside the typing box.</li>
+    <li>Write each word in English letters, for example "{L.example}".</li>
+    <li>Press space, Enter or a punctuation mark. The word before it converts to {N} immediately.</li>
+    <li>If a word comes out wrong, press Ctrl+Z, change the spelling slightly and type it again.</li>
+    <li>Use <b>Copy</b> or <b>Download .txt</b> to take your text to WhatsApp, Word, Google Docs or your website.</li>
+  </ul>
+
+  <h2>About the {N} Language and Script</h2>
+  <p>{D.about}</p>
+
+  <h2>{N} Spelling Tips for Better Results</h2>
+  <p>{D.tips}</p>
+
+  <h2>{N} Words to Practise</h2>
+  <p>Type the English spelling in the first column and compare the result with the second.</p>
+  <div class="tbl-wrap"><table class="tbl">
+    <thead><tr><th>Type this</th><th>You get</th><th>Meaning</th></tr></thead>
+    <tbody>{D.words.map((w) => <tr><td>{w[0]}</td><td dir={L.rtl ? 'rtl' : 'ltr'}>{w[1]}</td><td>{w[2]}</td></tr>)}</tbody>
+  </table></div>
+
+  <h2>{N} to English Translation</h2>
+  <p>Switch to the {N} → English tab, paste your text and press Translate. Long text is split into small parts and translated one part at a time. Use full sentences with a full stop at the end for the best result. Machine translation is a quick guide to meaning, so have legal, medical and official documents checked by a person who knows both languages.</p>
+
+  <h2>Who Uses a {N} Typing Tool?</h2>
+  <p>{D.users}</p>
+
+  <h2>Privacy</h2>
+  <p>Your text is processed in your browser and is not stored by this website. Small pieces of text are sent to online language services to convert and translate words, so do not enter passwords or banking details. Read our <a href={import.meta.env.BASE_URL + 'privacy-policy/'}>Privacy Policy</a> for details.</p>
+
+  <h2>Frequently Asked Questions</h2>
+  {faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
+  <script type="application/ld+json" set:html={ld} />
+</article>

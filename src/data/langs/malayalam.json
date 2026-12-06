@@ -1,0 +1,58 @@
+{
+ "intro": "Write Malayalam with an English keyboard. Type \"sukhamano\" and the tool gives \"സുഖമാണോ\". It is built for quick messages, student work and blog writing in Malayalam.",
+ "about": "Malayalam is spoken by around 35 million people, mainly in Kerala and Lakshadweep and by a large diaspora in the Gulf. Its script has many rounded letters and a large set of conjuncts.",
+ "tips": "Use \"aa\" for ആ, \"ee\" for ഈ and \"oo\" for ഊ. The special letters ഴ, ള and റ are typed as \"zh\", \"L\" and \"R\", so \"mazha\" gives \"മഴ\" and \"keralam\" gives \"കേരളം\". The chillu endings like ൻ, ൽ and ർ come from typing \"n\", \"l\" and \"r\" at the end of a word. Use \"nj\" for ഞ, as in \"njan\" for \"ഞാൻ\", and \"ng\" for ങ.",
+ "users": "Students in Kerala, Malayalam bloggers and news writers, Gulf workers who message family, and anyone who wants to write Onam and Vishu greetings in Malayalam.",
+ "words": [
+  [
+   "namaskaram",
+   "നമസ്കാരം",
+   "greeting"
+  ],
+  [
+   "nanni",
+   "നന്ദി",
+   "thank you"
+  ],
+  [
+   "sukhamano",
+   "സുഖമാണോ",
+   "how are you"
+  ],
+  [
+   "keralam",
+   "കേരളം",
+   "Kerala"
+  ],
+  [
+   "malayalam",
+   "മലയാളം",
+   "Malayalam"
+  ],
+  [
+   "amma",
+   "അമ്മ",
+   "mother"
+  ],
+  [
+   "mazha",
+   "മഴ",
+   "rain"
+  ],
+  [
+   "njan",
+   "ഞാൻ",
+   "I"
+  ]
+ ],
+ "faq": [
+  [
+   "How do I type chillu letters?",
+   "Type the consonant at the end of the word, for example \"avan\" gives \"അവൻ\"."
+  ],
+  [
+   "Is Malayalam hard to type phonetically?",
+   "It takes a little practice with zh, L and R, but the word list above covers the main cases."
+  ]
+ ]
+}

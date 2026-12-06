@@ -1,0 +1,58 @@
+{
+ "intro": "Type Urdu using English letters and get Urdu script in a right-to-left box. Write \"aap kaise hain\" and the tool shows \"آپ کیسے ہیں\". It works on any device without an Urdu keyboard.",
+ "about": "Urdu is spoken by over 70 million native speakers and is the national language of Pakistan, with large communities in India. It is written in a Persian-Arabic script from right to left and has a rich tradition of poetry.",
+ "tips": "Urdu is written right to left, and the typing box switches direction automatically. Use \"aa\" for آ or ا, \"ee\" for ی and \"oo\" for و. Use \"kh\" for خ, \"gh\" for غ, \"sh\" for ش and \"zh\" for ژ. Short vowels are normally not written, so \"kitab\" gives \"کتاب\". For ہ and ھ, spelling such as \"hai\" and \"bhai\" helps. Type full words rather than abbreviations for the best accuracy.",
+ "users": "Students and teachers, poets and shayari writers, journalists and bloggers, and anyone who needs to write Urdu messages and documents quickly.",
+ "words": [
+  [
+   "salam",
+   "سلام",
+   "greeting"
+  ],
+  [
+   "shukriya",
+   "شکریہ",
+   "thank you"
+  ],
+  [
+   "aap kaise hain",
+   "آپ کیسے ہیں",
+   "how are you"
+  ],
+  [
+   "mera naam",
+   "میرا نام",
+   "my name"
+  ],
+  [
+   "pakistan",
+   "پاکستان",
+   "Pakistan"
+  ],
+  [
+   "lahore",
+   "لاہور",
+   "Lahore"
+  ],
+  [
+   "ammi",
+   "امی",
+   "mother"
+  ],
+  [
+   "khush amdeed",
+   "خوش آمدید",
+   "welcome"
+  ]
+ ],
+ "faq": [
+  [
+   "Why does the text run right to left?",
+   "Urdu is written right to left, and the tool sets the box direction for you."
+  ],
+  [
+   "Can I use the text in Word or WhatsApp?",
+   "Yes. The output is Unicode Urdu and works in all modern apps."
+  ]
+ ]
+}
