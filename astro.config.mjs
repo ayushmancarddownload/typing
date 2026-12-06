@@ -1,8 +1,7 @@
 import { defineConfig } from 'astro/config';
-import sitemap from '@astrojs/sitemap';
 
+// TODO: apni GitHub username aur repo name yahan badlo
 export default defineConfig({
-  // Apni domain yahan daalein (SEO / sitemap ke liye)
-  site: 'https://softhindi.in',
-  integrations: [sitemap()],
+  site: 'https://YOUR-USERNAME.github.io',
+  base: '/YOUR-REPO-NAME',
 });
