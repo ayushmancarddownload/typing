@@ -1,0 +1,37 @@
+{
+ "script": "Persian script",
+ "about": "Persian (Farsi) is spoken in Iran, Afghanistan (as Dari) and Tajikistan. It uses the Arabic script with four extra letters, پ, چ, ژ and گ, and is written from right to left.",
+ "tips": "Use p for پ, ch for چ, zh for ژ and g for گ. Short vowels are not written, so type mainly consonants and long vowels, for example ketab for کتاب.",
+ "words": [
+  [
+   "salam",
+   "سلام",
+   "hello"
+  ],
+  [
+   "mersi",
+   "مرسی",
+   "thank you"
+  ],
+  [
+   "iran",
+   "ایران",
+   "Iran"
+  ],
+  [
+   "tehran",
+   "تهران",
+   "Tehran"
+  ],
+  [
+   "ketab",
+   "کتاب",
+   "book"
+  ],
+  [
+   "ab",
+   "آب",
+   "water"
+  ]
+ ]
+}

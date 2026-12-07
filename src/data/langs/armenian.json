@@ -1,0 +1,32 @@
+{
+ "script": "Armenian alphabet",
+ "about": "Armenian has its own alphabet, created by Mesrop Mashtots in 405 AD. It has 38 letters and is used in Armenia and by communities around the world.",
+ "tips": "Use sh for շ, ch for չ, zh for ժ, kh for խ and gh for ղ. Armenian has two spelling systems; this tool follows the common modern one.",
+ "words": [
+  [
+   "barev",
+   "բարեւ",
+   "hello"
+  ],
+  [
+   "shnorhakalutyun",
+   "շնորհակալություն",
+   "thank you"
+  ],
+  [
+   "hayastan",
+   "Հայաստան",
+   "Armenia"
+  ],
+  [
+   "yerevan",
+   "Երևան",
+   "Yerevan"
+  ],
+  [
+   "jur",
+   "ջուր",
+   "water"
+  ]
+ ]
+}

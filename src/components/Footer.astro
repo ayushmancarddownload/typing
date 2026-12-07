@@ -1,12 +1,13 @@
 ---
 import site from '../data/site.json';
-import langs from '../data/languages.json';
+import { langs } from '../lib/langs.js';
 const base = import.meta.env.BASE_URL;
+const all = Object.values(langs);
 ---
 <footer class="site-footer">
   <div class="wrap fgrid">
-    <div><h3>{site.name}</h3><p>{site.description}</p></div>
-    <div><h3>Typing Tools</h3><ul>{Object.values(langs).map((l) => <li><a href={base + l.path}>{l.name} Typing</a></li>)}</ul></div>
+    <div><h3>{site.name}</h3><p>{site.description}</p><p>Built by <a href={base + 'author/niraj-sidar/'}>Niraj Sidar</a>, CEO &amp; Founder.</p></div>
+    <div><h3>Popular Tools</h3><ul>{all.slice(0, 10).map((l) => <li><a href={base + l.path}>{l.name} Typing</a></li>)}<li><a href={base + 'languages/'}><b>All {all.length} tools →</b></a></li></ul></div>
     <div><h3>Pages</h3><ul>{site.pages.map((n) => <li><a href={base + n.path}>{n.label}</a></li>)}</ul></div>
     <div><h3>Contact</h3><p>Email : <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></p></div>
   </div>

@@ -1,0 +1,37 @@
+{
+ "script": "Assamese (Bengali-Assamese) script",
+ "about": "Assamese is the main language of Assam, spoken by about 15 million people. Its script looks like Bengali but has two distinctive letters, ৰ and ৱ.",
+ "tips": "Use r for ৰ and w for ৱ, so a word like asom becomes অসম. Long vowels use double letters, aa for আ and ee for ঈ, and kh, gh, bh give the aspirated letters.",
+ "words": [
+  [
+   "nomoskar",
+   "নমস্কাৰ",
+   "greeting"
+  ],
+  [
+   "dhonyobad",
+   "ধন্যবাদ",
+   "thank you"
+  ],
+  [
+   "asom",
+   "অসম",
+   "Assam"
+  ],
+  [
+   "guwahati",
+   "গুৱাহাটী",
+   "Guwahati"
+  ],
+  [
+   "maa",
+   "মা",
+   "mother"
+  ],
+  [
+   "pani",
+   "পানী",
+   "water"
+  ]
+ ]
+}

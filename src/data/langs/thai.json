@@ -1,0 +1,32 @@
+{
+ "script": "Thai script",
+ "about": "Thai is a tonal language with 44 consonant letters and its own vowel signs. Words in a sentence are not separated by spaces.",
+ "tips": "Type the sound of each word, for example sawasdee. Tone marks are chosen by the tool, and a space ends the word.",
+ "words": [
+  [
+   "sawasdee",
+   "สวัสดี",
+   "hello"
+  ],
+  [
+   "khob khun",
+   "ขอบคุณ",
+   "thank you"
+  ],
+  [
+   "thailand",
+   "ประเทศไทย",
+   "Thailand"
+  ],
+  [
+   "krungthep",
+   "กรุงเทพ",
+   "Bangkok"
+  ],
+  [
+   "nam",
+   "น้ำ",
+   "water"
+  ]
+ ]
+}

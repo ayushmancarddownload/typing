@@ -1,8 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
-import LangGrid from '../components/LangGrid.astro';
+import ToolDirectory from '../components/ToolDirectory.astro';
+import { langs } from '../lib/langs.js';
+const n = Object.keys(langs).length;
 ---
-<Base title="All Typing Tools - Hindi, Telugu, Tamil, Nepali and More" description="Free online typing tools for Hindi, Telugu, Tamil, Nepali, Bengali, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Urdu and Odia.">
+<Base title={`All ${n} Typing Tools - Type in Any Language Online`} description={`Directory of ${n} free online typing tools: Hindi, Tamil, Telugu, Bengali, Urdu, Arabic, Russian, Japanese, Korean, Chinese and more.`}>
   <section class="hero small"><div class="wrap"><h1>All Typing Tools</h1><p>Choose your language and start typing with English letters.</p></div></section>
-  <main class="wrap main"><LangGrid heading="Choose a Language" /></main>
+  <main class="wrap main"><ToolDirectory /></main>
 </Base>

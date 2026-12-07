@@ -1,5 +1,5 @@
 ---
-import langs from '../data/languages.json';
+import { langs } from '../lib/langs.js';
 const { lang } = Astro.props;
 const L = langs[lang];
 ---
@@ -133,6 +133,7 @@ const L = langs[lang];
         for (const c of chunkText(text)) {
           const r = await fetch("https://api.mymemory.translated.net/get?q=" + encodeURIComponent(c) + "&langpair=" + PAIR);
           const d = await r.json();
+          if (Number(d.responseStatus) !== 200) throw new Error("unsupported");
           results.push(d.responseData && d.responseData.translatedText ? d.responseData.translatedText : c);
         }
         output.value = results.join(" ");

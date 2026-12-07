@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
 import guides from '../../data/guides.json';
 export function getStaticPaths() {
   return guides.map((g) => ({ params: { slug: g.slug }, props: { g } }));
@@ -12,9 +13,11 @@ const base = import.meta.env.BASE_URL;
   <main class="wrap main">
     <article class="prose card">
       <p class="crumb"><a href={base}>Home</a> › <a href={base + 'guides/'}>Guides</a></p>
+      <p class="byline">By <a href={base + 'author/niraj-sidar/'}>Niraj Sidar</a> · Last reviewed December 2026</p>
       <p>{g.desc}</p>
       {g.sections.map((s) => <><h2>{s.h}</h2>{s.p.map((t) => <p>{t}</p>)}</>)}
-      <p>Ready to try it? Open the <a href={base}>Hindi typing tool</a> or <a href={base + 'languages/'}>choose another language</a>.</p>
+      <p>Ready to try it? Open the <a href={base + 'hindi-typing/'}>Hindi typing tool</a> or <a href={base + 'languages/'}>choose another language</a>.</p>
     </article>
+    <AuthorBox />
   </main>
 </Base>

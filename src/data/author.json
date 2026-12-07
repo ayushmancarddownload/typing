@@ -1,0 +1,21 @@
+{
+  "name": "Niraj Sidar",
+  "role": "CEO & Founder",
+  "location": "Chhattisgarh, India",
+  "initials": "NS",
+  "slug": "author/niraj-sidar/",
+  "bio": [
+    "Niraj Sidar is the founder of exmppr. He runs the website with the aim of delivering subject-wise exam preparation material, meaning detailed lessons, notes and practice questions, in simple Hindi in one place.",
+    "He is responsible for the technical structure of the websites, the publishing policy and the final quality of every page. Checking facts and examples before a page is published is his priority. He also builds and maintains free web tools such as these typing tools."
+  ],
+  "education": [
+    "M.A. (2022), Mahatma Gandhi Arts & Science College, Kharsia",
+    "B.Sc. (2018), Mahatma Gandhi Arts & Science College, Kharsia",
+    "ITI COPA (2019), Govt. ITI, Kharsia"
+  ],
+  "expertise": [
+    "Web Development",
+    "SEO & Content Strategy",
+    "Publishing Policy"
+  ]
+}

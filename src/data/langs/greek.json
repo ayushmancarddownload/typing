@@ -1,0 +1,37 @@
+{
+ "script": "Greek alphabet",
+ "about": "Greek has been written with its own alphabet for about 2,800 years, and many scientific words come from it. The modern alphabet has 24 letters and uses an accent mark to show stress.",
+ "tips": "Use th for θ, ps for ψ, ch or x for χ, and ee or i for η. The tool places the stress accent for you in most common words.",
+ "words": [
+  [
+   "yia sou",
+   "γεια σου",
+   "hello"
+  ],
+  [
+   "efharisto",
+   "ευχαριστώ",
+   "thank you"
+  ],
+  [
+   "ellada",
+   "Ελλάδα",
+   "Greece"
+  ],
+  [
+   "athina",
+   "Αθήνα",
+   "Athens"
+  ],
+  [
+   "nero",
+   "νερό",
+   "water"
+  ],
+  [
+   "vivlio",
+   "βιβλίο",
+   "book"
+  ]
+ ]
+}

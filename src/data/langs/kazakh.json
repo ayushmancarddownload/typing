@@ -1,0 +1,37 @@
+{
+ "script": "Cyrillic",
+ "about": "Kazakh is the official language of Kazakhstan and is written in a 42-letter Cyrillic alphabet that includes ә, ғ, қ, ң, ө, ұ, ү, һ and і.",
+ "tips": "Use q for қ, gh for ғ, ng for ң, and try o and u variants for ө, ұ and ү. Word endings change with vowel harmony, so check them after typing.",
+ "words": [
+  [
+   "salem",
+   "сәлем",
+   "hello"
+  ],
+  [
+   "rakhmet",
+   "рахмет",
+   "thank you"
+  ],
+  [
+   "qazaqstan",
+   "Қазақстан",
+   "Kazakhstan"
+  ],
+  [
+   "astana",
+   "Астана",
+   "Astana"
+  ],
+  [
+   "su",
+   "су",
+   "water"
+  ],
+  [
+   "kitap",
+   "кітап",
+   "book"
+  ]
+ ]
+}

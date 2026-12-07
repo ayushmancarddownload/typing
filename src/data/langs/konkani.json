@@ -1,0 +1,32 @@
+{
+ "script": "Devanagari",
+ "about": "Konkani is the official language of Goa and is spoken along the western coast of India. It has been written in Devanagari, Roman, Kannada and other scripts, and Devanagari is the official script in Goa.",
+ "tips": "This tool writes Devanagari. Type long vowels with double letters and nasal sounds with n or m before a consonant, for example kon-kani gives कोंकणी.",
+ "words": [
+  [
+   "namaskar",
+   "नमस्कार",
+   "greeting"
+  ],
+  [
+   "dhanyavad",
+   "धन्यवाद",
+   "thank you"
+  ],
+  [
+   "konkani",
+   "कोंकणी",
+   "Konkani"
+  ],
+  [
+   "goa",
+   "गोवा",
+   "Goa"
+  ],
+  [
+   "paani",
+   "पाणी",
+   "water"
+  ]
+ ]
+}

@@ -1,0 +1,13 @@
+---
+import author from '../data/author.json';
+const base = import.meta.env.BASE_URL;
+---
+<section class="card authorbox">
+  <div class="avatar" aria-hidden="true">{author.initials}</div>
+  <div>
+    <p class="aname"><a href={base + author.slug}>{author.name}</a> <span>· {author.role}</span></p>
+    <p class="aloc">📍 {author.location}</p>
+    <p>{author.bio[0]}</p>
+    <p><a href={base + author.slug}>Read full profile →</a></p>
+  </div>
+</section>

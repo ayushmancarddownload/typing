@@ -1,0 +1,27 @@
+{
+ "script": "Khmer script",
+ "about": "Khmer is the official language of Cambodia, and its script is one of the oldest in Southeast Asia, with a large set of consonants and vowel signs.",
+ "tips": "Type syllables as they sound, such as suosdei. Subscript consonants are placed under the main letter by the tool.",
+ "words": [
+  [
+   "suosdei",
+   "សួស្តី",
+   "hello"
+  ],
+  [
+   "orkun",
+   "អរគុណ",
+   "thank you"
+  ],
+  [
+   "kampuchea",
+   "កម្ពុជា",
+   "Cambodia"
+  ],
+  [
+   "tuk",
+   "ទឹក",
+   "water"
+  ]
+ ]
+}

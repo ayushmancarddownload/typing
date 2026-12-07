@@ -1,6 +1,80 @@
 ---
-import Page from '../layouts/Page.astro';
-import Article from '../components/articles/Hindi.astro';
+import Base from '../layouts/Base.astro';
+import Tool from '../components/Tool.astro';
+import ToolDirectory from '../components/ToolDirectory.astro';
 import GuideList from '../components/GuideList.astro';
+import AuthorBox from '../components/AuthorBox.astro';
+import { langs } from '../lib/langs.js';
+const base = import.meta.env.BASE_URL;
+const n = Object.keys(langs).length;
+const popular = ['hindi', 'tamil', 'telugu', 'bengali', 'urdu', 'arabic', 'russian', 'japanese'].filter((k) => langs[k]);
+const faq = [
+  ['Is this typing tool really free?', 'Yes. Every tool is free to use with no sign-up, no download and no daily limit.'],
+  ['How does typing with English letters work?', 'You write a word the way it sounds, for example "namaste", and press space. The tool converts it to the script of your language, such as "नमस्ते".'],
+  ['Which languages can I type?', `The site has ${n} typing tools covering Indian languages, Middle Eastern and Central Asian languages, European languages, African languages and East and Southeast Asian languages.`],
+  ['Can I use the text in WhatsApp, Word or my website?', 'Yes. The output is standard Unicode text and works in all modern apps, documents and websites.'],
+  ['Do the tools work on mobile?', 'Yes. The pages are made for phones, tablets and computers and need only your normal English keyboard.']
+];
+const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
+const feats = [
+  ['⌨️', 'Type with English letters', 'No special keyboard. Write words phonetically and get the real script.'],
+  ['🌍', `${n} languages`, 'From Hindi and Tamil to Arabic, Russian, Japanese and Chinese.'],
+  ['🔁', 'Translate to English', 'Switch tabs to translate your text back to English in one click.'],
+  ['✅', 'Standard Unicode', 'Text works in WhatsApp, Word, Google Docs, emails and websites.'],
+  ['📋', 'Copy and download', 'Copy to the clipboard or save as a .txt file instantly.'],
+  ['🔒', 'No sign-up', 'No account needed. Press Clear and your text is gone from the screen.']
+];
 ---
-<Page lang="hindi"><Article /><GuideList limit={3} /></Page>
+<Base>
+  <section class="hero landing">
+    <div class="wrap">
+      <p class="eyebrow">Free · No sign-up · Unicode output</p>
+      <h1>Type in {n}+ Languages with Your English Keyboard</h1>
+      <p class="lead">Write words the way they sound and get Hindi, Tamil, Telugu, Arabic, Russian, Japanese and many more languages instantly. Translate back to English in one click.</p>
+      <div class="hero-search">
+        <input id="hero-search" type="search" placeholder="Search your language..." aria-label="Search language" autocomplete="off" />
+        <a class="btn amber" href="#tools">Browse all tools</a>
+      </div>
+      <p class="chips"><span>Popular:</span>{popular.map((k) => <a href={base + langs[k].path}>{langs[k].name}</a>)}</p>
+      <ul class="stats">
+        <li><b>{n}</b><span>Languages</span></li><li><b>100%</b><span>Free</span></li><li><b>Unicode</b><span>Output</span></li><li><b>2-way</b><span>Typing &amp; Translate</span></li>
+      </ul>
+    </div>
+  </section>
+  <main class="wrap main">
+    <section id="demo">
+      <h2 class="demo-h">Try it now: Hindi typing</h2>
+      <Tool lang="hindi" />
+    </section>
+    <ToolDirectory />
+    <section class="card">
+      <h2 class="sec-h">How it works</h2>
+      <ol class="steps">
+        <li><b>1. Choose a language</b><span>Pick your language from the directory above.</span></li>
+        <li><b>2. Type in English letters</b><span>Write each word as it sounds and press space.</span></li>
+        <li><b>3. Copy or download</b><span>Use the text anywhere, or translate it to English.</span></li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 class="sec-h">Why use these typing tools</h2>
+      <div class="feats">{feats.map(([i, t, d]) => <div class="feat"><span class="ficon">{i}</span><b>{t}</b><span>{d}</span></div>)}</div>
+    </section>
+    <GuideList limit={3} />
+    <AuthorBox />
+    <section class="card prose">
+      <h2>Frequently Asked Questions</h2>
+      {faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
+      <script type="application/ld+json" set:html={ld} />
+    </section>
+  </main>
+  <script>
+    const hs = document.getElementById('hero-search');
+    hs?.addEventListener('input', () => {
+      const ts = document.getElementById('tool-search');
+      if (!ts) return;
+      ts.value = hs.value;
+      ts.dispatchEvent(new Event('input'));
+      if (hs.value.trim()) document.getElementById('tools')?.scrollIntoView({ behavior: 'smooth' });
+    });
+  </script>
+</Base>

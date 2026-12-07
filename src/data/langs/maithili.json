@@ -1,0 +1,37 @@
+{
+ "script": "Devanagari",
+ "about": "Maithili is spoken by around 34 million people in Bihar, Jharkhand and Nepal and is one of India's 22 scheduled languages. It has its own old Tirhuta script, but Devanagari is used today.",
+ "tips": "Maithili uses Devanagari, so the Hindi rules apply: aa for आ, ee for ई, kh for ख and capital T for ट. Check verb endings such as -ainh and -ichhi, which differ from Hindi.",
+ "words": [
+  [
+   "pranam",
+   "प्रणाम",
+   "greeting"
+  ],
+  [
+   "dhanyavad",
+   "धन्यवाद",
+   "thank you"
+  ],
+  [
+   "mithila",
+   "मिथिला",
+   "Mithila"
+  ],
+  [
+   "maithili",
+   "मैथिली",
+   "Maithili"
+  ],
+  [
+   "paani",
+   "पानी",
+   "water"
+  ],
+  [
+   "bihar",
+   "बिहार",
+   "Bihar"
+  ]
+ ]
+}

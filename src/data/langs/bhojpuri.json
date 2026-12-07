@@ -1,0 +1,32 @@
+{
+ "script": "Devanagari",
+ "about": "Bhojpuri is spoken by more than 50 million people in Bihar, Uttar Pradesh, Jharkhand and Nepal, and by communities in Mauritius and Fiji. It is written in Devanagari and has a strong folk music tradition.",
+ "tips": "This tool uses the Hindi engine, because Bhojpuri shares Devanagari with Hindi. Type Bhojpuri words phonetically and check endings such as -ba and -ni. Translation uses Hindi as the source language.",
+ "words": [
+  [
+   "pranam",
+   "प्रणाम",
+   "greeting"
+  ],
+  [
+   "dhanyavad",
+   "धन्यवाद",
+   "thank you"
+  ],
+  [
+   "bhojpuri",
+   "भोजपुरी",
+   "Bhojpuri"
+  ],
+  [
+   "bihar",
+   "बिहार",
+   "Bihar"
+  ],
+  [
+   "paani",
+   "पानी",
+   "water"
+  ]
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "script": "Ge'ez (Ethiopic) script",
+ "about": "Tigrinya is spoken in Eritrea and the Tigray region of Ethiopia and is written in the Ge'ez script.",
+ "tips": "Type each syllable as consonant plus vowel. Tigrinya uses some letters that Amharic does not, so try different spellings of the sounds q, k and h.",
+ "words": [
+  [
+   "selam",
+   "ሰላም",
+   "hello"
+  ],
+  [
+   "ertra",
+   "ኤርትራ",
+   "Eritrea"
+  ],
+  [
+   "asmera",
+   "ኣስመራ",
+   "Asmara"
+  ],
+  [
+   "mai",
+   "ማይ",
+   "water"
+  ]
+ ]
+}

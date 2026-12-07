@@ -1,0 +1,37 @@
+{
+ "script": "Devanagari",
+ "about": "Sanskrit is one of the oldest languages in the world and the language of the Vedas, the Upanishads and classical Indian literature. It is still used in rituals, study and scholarship, and Devanagari is its most common script.",
+ "tips": "Sanskrit words often end in visarga and halant, such as धन्यवादः. Type a final h for visarga (dhanyavadah) and use capital letters for retroflex sounds, such as T, D and N, as in Sanskrit grammar.",
+ "words": [
+  [
+   "namaste",
+   "नमस्ते",
+   "greeting"
+  ],
+  [
+   "dhanyavadah",
+   "धन्यवादः",
+   "thank you"
+  ],
+  [
+   "bharatam",
+   "भारतम्",
+   "India"
+  ],
+  [
+   "sanskritam",
+   "संस्कृतम्",
+   "Sanskrit"
+  ],
+  [
+   "jalam",
+   "जलम्",
+   "water"
+  ],
+  [
+   "mata",
+   "माता",
+   "mother"
+  ]
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "script": "Cyrillic",
+ "about": "Tajik is a form of Persian spoken in Tajikistan and written in Cyrillic with extra letters such as ҷ, ӣ, ӯ, қ, ҳ and ғ.",
+ "tips": "Use j for ҷ in many words, q for қ, h for ҳ and gh for ғ, and try variations when a word looks wrong. Long vowels such as ӣ and ӯ appear in common endings.",
+ "words": [
+  [
+   "salom",
+   "салом",
+   "hello"
+  ],
+  [
+   "rahmat",
+   "раҳмат",
+   "thank you"
+  ],
+  [
+   "tojikiston",
+   "Тоҷикистон",
+   "Tajikistan"
+  ],
+  [
+   "dushanbe",
+   "Душанбе",
+   "Dushanbe"
+  ],
+  [
+   "ob",
+   "об",
+   "water"
+  ]
+ ]
+}

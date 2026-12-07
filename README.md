@@ -32,3 +32,9 @@ npm run build
 - `sitemap-index.xml`, `robots.txt`, `ads.txt` build me khud ban jate hain
 - AdSense approval ke baad `src/data/site.json` me `adsense.client` ("ca-pub-XXXX") daalo: script + ads.txt dono auto ban jayenge
 - `site.json` me `domain` aur `contactEmail` apne asli domain/email se badlo (privacy policy aur footer me dikhta hai)
+
+## 52 languages, landing page, author (v3)
+- `src/data/languages.json`: har language ki entry (`group`, `itc`, `pair`, `enabled`). Content: `src/data/langs/<naam>.json`
+- Pehle `node scripts/check-languages.mjs` chalao (internet chahiye). Jo language FAIL ho use `--fix` se `enabled:false` kar do, wo site se hat jayegi.
+- Naya language: languages.json + langs/<naam>.json me entry, bas. Page, menu, directory aur sitemap apne aap ban jate hain.
+- Author: `src/data/author.json` (profile page: /author/niraj-sidar/). Home: `src/pages/index.astro`

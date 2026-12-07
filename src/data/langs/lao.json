@@ -1,0 +1,32 @@
+{
+ "script": "Lao script",
+ "about": "Lao is the official language of Laos and is closely related to Thai. Its script is rounder and has fewer letters.",
+ "tips": "Type syllables as they sound, such as sabaidee. Tone is shown by marks that the tool chooses.",
+ "words": [
+  [
+   "sabaidee",
+   "ສະບາຍດີ",
+   "hello"
+  ],
+  [
+   "khop chai",
+   "ຂອບໃຈ",
+   "thank you"
+  ],
+  [
+   "lao",
+   "ລາວ",
+   "Lao"
+  ],
+  [
+   "vientiane",
+   "ວຽງຈັນ",
+   "Vientiane"
+  ],
+  [
+   "nam",
+   "ນ້ຳ",
+   "water"
+  ]
+ ]
+}

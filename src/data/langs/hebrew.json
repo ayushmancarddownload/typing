@@ -1,0 +1,32 @@
+{
+ "script": "Hebrew script",
+ "about": "Hebrew is the official language of Israel and has been revived as a spoken language over the last century. It is written right to left with 22 letters, and vowel marks are usually left out.",
+ "tips": "Type the consonants and long vowels, for example shalom. Several English letters map to the same Hebrew letter, such as t for ת and ט, so try another spelling if the result is not what you expect.",
+ "words": [
+  [
+   "shalom",
+   "שלום",
+   "hello"
+  ],
+  [
+   "toda",
+   "תודה",
+   "thank you"
+  ],
+  [
+   "yisrael",
+   "ישראל",
+   "Israel"
+  ],
+  [
+   "sefer",
+   "ספר",
+   "book"
+  ],
+  [
+   "mayim",
+   "מים",
+   "water"
+  ]
+ ]
+}

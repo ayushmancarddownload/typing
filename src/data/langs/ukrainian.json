@@ -1,0 +1,37 @@
+{
+ "script": "Cyrillic",
+ "about": "Ukrainian is the official language of Ukraine and has a 33-letter Cyrillic alphabet with the letters і, ї, є and ґ that Russian does not have.",
+ "tips": "Use i for і, yi for ї, ye for є and g for г, while ґ is typed as gg or g with a variant. Use shch for щ and the apostrophe for the soft sign.",
+ "words": [
+  [
+   "pryvit",
+   "привіт",
+   "hello"
+  ],
+  [
+   "dyakuyu",
+   "дякую",
+   "thank you"
+  ],
+  [
+   "ukrayina",
+   "Україна",
+   "Ukraine"
+  ],
+  [
+   "kyiv",
+   "Київ",
+   "Kyiv"
+  ],
+  [
+   "knyha",
+   "книга",
+   "book"
+  ],
+  [
+   "voda",
+   "вода",
+   "water"
+  ]
+ ]
+}

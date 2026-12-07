@@ -1,0 +1,32 @@
+{
+ "script": "Cyrillic",
+ "about": "Mongolian is the national language of Mongolia and is written in Cyrillic with the extra letters ө and ү. A traditional vertical script is also used in Inner Mongolia.",
+ "tips": "This tool writes Cyrillic Mongolian. Use o and u variants for ө and ү, kh for х and ts for ц, and check the vowels, which follow harmony rules.",
+ "words": [
+  [
+   "sain baina uu",
+   "сайн байна уу",
+   "hello"
+  ],
+  [
+   "bayarlalaa",
+   "баярлалаа",
+   "thank you"
+  ],
+  [
+   "mongol",
+   "Монгол",
+   "Mongolia"
+  ],
+  [
+   "ulaanbaatar",
+   "Улаанбаатар",
+   "Ulaanbaatar"
+  ],
+  [
+   "us",
+   "ус",
+   "water"
+  ]
+ ]
+}

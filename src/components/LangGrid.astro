@@ -1,8 +1,9 @@
 ---
-import langs from '../data/languages.json';
+import { langs } from '../lib/langs.js';
 const { exclude = '', heading = 'More Typing Tools' } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const items = Object.entries(langs).filter(([k]) => k !== exclude);
+const cur = langs[exclude];
+const items = Object.entries(langs).filter(([k, l]) => k !== exclude && (!cur || l.group === cur.group)).slice(0, 12);
 ---
 <section class="card">
   <h2 class="sec-h">{heading}</h2>
@@ -15,4 +16,5 @@ const items = Object.entries(langs).filter(([k]) => k !== exclude);
       </a>
     ))}
   </div>
+  <p class="more"><a class="btn" href={base + 'languages/'}>View all {Object.keys(langs).length} typing tools →</a></p>
 </section>

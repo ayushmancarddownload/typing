@@ -1,0 +1,37 @@
+{
+ "script": "Cyrillic",
+ "about": "Russian is spoken by about 250 million people worldwide and is written in a 33-letter Cyrillic alphabet.",
+ "tips": "Use zh for ж, kh for х, ts for ц, ch for ч, sh for ш, shch for щ, yu for ю and ya for я. Type an apostrophe for the soft sign ь, as in den' for день.",
+ "words": [
+  [
+   "privet",
+   "привет",
+   "hello"
+  ],
+  [
+   "spasibo",
+   "спасибо",
+   "thank you"
+  ],
+  [
+   "rossiya",
+   "Россия",
+   "Russia"
+  ],
+  [
+   "moskva",
+   "Москва",
+   "Moscow"
+  ],
+  [
+   "kniga",
+   "книга",
+   "book"
+  ],
+  [
+   "voda",
+   "вода",
+   "water"
+  ]
+ ]
+}

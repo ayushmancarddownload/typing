@@ -1,0 +1,32 @@
+{
+ "script": "Tibetan script",
+ "about": "Tibetan is spoken in Tibet and by communities in India, Nepal and Bhutan. Its script is written from left to right, and a small dot called tsheg separates syllables.",
+ "tips": "Type each syllable with a space or dash between syllables. The tool adds the tsheg marks for you in common words.",
+ "words": [
+  [
+   "tashi delek",
+   "བཀྲ་ཤིས་བདེ་ལེགས",
+   "greeting"
+  ],
+  [
+   "thuje che",
+   "ཐུགས་རྗེ་ཆེ",
+   "thank you"
+  ],
+  [
+   "bod",
+   "བོད",
+   "Tibet"
+  ],
+  [
+   "lhasa",
+   "ལྷ་ས",
+   "Lhasa"
+  ],
+  [
+   "chu",
+   "ཆུ",
+   "water"
+  ]
+ ]
+}

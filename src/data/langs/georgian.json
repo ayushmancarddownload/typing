@@ -1,0 +1,32 @@
+{
+ "script": "Georgian (Mkhedruli) script",
+ "about": "Georgian has its own script, Mkhedruli, with 33 letters and no capital letters. It is the official language of Georgia.",
+ "tips": "Use sh for შ, ch for ჩ, zh for ჟ, kh for ხ, and capital letters for the ejective sounds, such as T, K and P.",
+ "words": [
+  [
+   "gamarjoba",
+   "გამარჯობა",
+   "hello"
+  ],
+  [
+   "madloba",
+   "მადლობა",
+   "thank you"
+  ],
+  [
+   "sakartvelo",
+   "საქართველო",
+   "Georgia"
+  ],
+  [
+   "tbilisi",
+   "თბილისი",
+   "Tbilisi"
+  ],
+  [
+   "tskali",
+   "წყალი",
+   "water"
+  ]
+ ]
+}

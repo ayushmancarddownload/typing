@@ -1,0 +1,27 @@
+{
+ "script": "Burmese script",
+ "about": "Burmese is the official language of Myanmar and is written in a round script that grew out of Indian scripts. It is a tonal language.",
+ "tips": "Type each syllable as it sounds, for example mingalaba. Burmese uses stacked consonants, which the tool forms automatically.",
+ "words": [
+  [
+   "mingalaba",
+   "မင်္ဂလာပါ",
+   "hello"
+  ],
+  [
+   "myanmar",
+   "မြန်မာ",
+   "Myanmar"
+  ],
+  [
+   "yangon",
+   "ရန်ကုန်",
+   "Yangon"
+  ],
+  [
+   "yay",
+   "ရေ",
+   "water"
+  ]
+ ]
+}

@@ -1,0 +1,38 @@
+---
+import { langs, groups } from '../lib/langs.js';
+const base = import.meta.env.BASE_URL;
+const byGroup = groups.map((g) => [g, Object.values(langs).filter((l) => l.group === g)]).filter(([, a]) => a.length);
+---
+<section class="card" id="tools">
+  <div class="dir-head">
+    <h2 class="sec-h">All {Object.keys(langs).length} Typing Tools</h2>
+    <input id="tool-search" class="tsearch" type="search" placeholder="Search a language, e.g. Tamil, Arabic, Japanese..." aria-label="Search typing tools" autocomplete="off" />
+  </div>
+  {byGroup.map(([g, items]) => (
+    <div class="dgroup">
+      <h3 class="gh">{g} <span>({items.length})</span></h3>
+      <div class="cards">
+        {items.map((l) => (
+          <a class="lcard" href={base + l.path} data-search={`${l.name} ${l.native}`.toLowerCase()}>
+            <span class="lnative" dir={l.rtl ? 'rtl' : 'ltr'}>{l.native}</span>
+            <span class="lname">{l.name} Typing Tool</span>
+            <span class="lsub">English → {l.name} &amp; {l.name} → English</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  ))}
+  <p id="no-tool" class="hidden">No tool found. Try another name, or <a href={`mailto:support@yourdomain.in`}>request a language</a>.</p>
+</section>
+<script>
+  const q = document.getElementById('tool-search');
+  const cards = [...document.querySelectorAll('#tools .lcard')];
+  const groups = [...document.querySelectorAll('#tools .dgroup')];
+  q?.addEventListener('input', () => {
+    const v = q.value.trim().toLowerCase();
+    let n = 0;
+    cards.forEach((c) => { const show = !v || c.dataset.search.includes(v); c.classList.toggle('hidden', !show); if (show) n++; });
+    groups.forEach((g) => g.classList.toggle('hidden', !g.querySelector('.lcard:not(.hidden)')));
+    document.getElementById('no-tool')?.classList.toggle('hidden', n > 0);
+  });
+</script>

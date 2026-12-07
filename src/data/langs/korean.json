@@ -1,0 +1,37 @@
+{
+ "script": "Hangul",
+ "about": "Korean is written in Hangul, an alphabet created in 1443 under King Sejong the Great. Letters are grouped into square syllable blocks.",
+ "tips": "Type the sounds in order using the Revised Romanisation, such as annyeonghaseyo. Use eo for ㅓ, eu for ㅡ, ae for ㅐ and kk, tt, pp for the tense consonants.",
+ "words": [
+  [
+   "annyeonghaseyo",
+   "안녕하세요",
+   "hello"
+  ],
+  [
+   "gamsahamnida",
+   "감사합니다",
+   "thank you"
+  ],
+  [
+   "hanguk",
+   "한국",
+   "Korea"
+  ],
+  [
+   "seoul",
+   "서울",
+   "Seoul"
+  ],
+  [
+   "mul",
+   "물",
+   "water"
+  ],
+  [
+   "chaek",
+   "책",
+   "book"
+  ]
+ ]
+}

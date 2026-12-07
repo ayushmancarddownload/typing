@@ -1,0 +1,32 @@
+{
+ "script": "Uyghur Arabic script",
+ "about": "Uyghur is a Turkic language spoken mainly in Xinjiang, China, and by communities in Central Asia. It uses an Arabic-based script in which all vowels are written, from right to left.",
+ "tips": "Because every vowel is written, type full words with their vowels, such as rehmet. Use x for خ, gh for غ and zh for ژ.",
+ "words": [
+  [
+   "yaxshimusiz",
+   "ياخشىمۇسىز",
+   "hello"
+  ],
+  [
+   "rehmet",
+   "رەھمەت",
+   "thank you"
+  ],
+  [
+   "uyghur",
+   "ئۇيغۇر",
+   "Uyghur"
+  ],
+  [
+   "kitab",
+   "كىتاب",
+   "book"
+  ],
+  [
+   "su",
+   "سۇ",
+   "water"
+  ]
+ ]
+}

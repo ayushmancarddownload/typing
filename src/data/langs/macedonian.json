@@ -1,0 +1,32 @@
+{
+ "script": "Cyrillic",
+ "about": "Macedonian is the official language of North Macedonia and is written in a 31-letter Cyrillic alphabet that includes ѓ, ќ and ѕ.",
+ "tips": "Use gj for ѓ, kj for ќ, dz for ѕ, lj for љ and nj for њ. Spelling follows pronunciation.",
+ "words": [
+  [
+   "zdravo",
+   "здраво",
+   "hello"
+  ],
+  [
+   "blagodaram",
+   "благодарам",
+   "thank you"
+  ],
+  [
+   "makedonija",
+   "Македонија",
+   "Macedonia"
+  ],
+  [
+   "skopje",
+   "Скопје",
+   "Skopje"
+  ],
+  [
+   "voda",
+   "вода",
+   "water"
+  ]
+ ]
+}

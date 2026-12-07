@@ -1,0 +1,32 @@
+{
+ "script": "Devanagari",
+ "about": "Rajasthani is a group of related languages, including Marwari, Mewari and Dhundhari, spoken in Rajasthan and nearby states. It is written in Devanagari.",
+ "tips": "This tool uses the Hindi engine, since the script is shared. Spell words the way they sound locally, and use n or m for nasal sounds. Translation uses Hindi as the source language.",
+ "words": [
+  [
+   "khamma ghani",
+   "खम्मा घणी",
+   "greeting"
+  ],
+  [
+   "dhanyavad",
+   "धन्यवाद",
+   "thank you"
+  ],
+  [
+   "rajasthan",
+   "राजस्थान",
+   "Rajasthan"
+  ],
+  [
+   "jaipur",
+   "जयपुर",
+   "Jaipur"
+  ],
+  [
+   "paani",
+   "पानी",
+   "water"
+  ]
+ ]
+}

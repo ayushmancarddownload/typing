@@ -1,5 +1,5 @@
 ---
-import langs from '../data/languages.json';
+import { langs } from '../lib/langs.js';
 const { lang } = Astro.props;
 const L = langs[lang];
 const files = import.meta.glob('../data/langs/*.json', { eager: true });
@@ -8,14 +8,16 @@ const N = L.name;
 const faq = [
   [`Is the ${N} typing tool free?`, 'Yes. It is completely free, with no sign-up and no daily limit.'],
   [`Do I need to install a ${N} keyboard?`, 'No. Your normal English keyboard is enough on both mobile and computer.'],
-  ...D.faq,
+  ...(D.faq || []),
+  ...(D.script ? [[`Which script does the ${N} tool produce?`, `It produces ${N} text in ${D.script}, as standard Unicode that works in all modern apps and websites.`]] : []),
   ['Does it work offline?', 'No. An internet connection is needed for conversion and translation.']
 ];
 const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 ---
 <article class="prose card" id="guide">
   <h2>Free Online {N} Typing Tool: Type {N} Using English Letters</h2>
-  <p>{D.intro}</p>
+  <p class="byline">By <a href={import.meta.env.BASE_URL + 'author/niraj-sidar/'}>Niraj Sidar</a> · Last reviewed December 2026</p>
+  <p>{D.intro || `Type ${N} using English letters. Write "${D.words?.[0]?.[0] || L.example}" and the tool shows "${D.words?.[0]?.[1] || L.native}". You do not need a ${N} keyboard, so it works on any phone or computer.`}</p>
   <p>The page also includes a {N} to English mode, so you can understand a {N} message, notice or paragraph in seconds. There is nothing to install, no account to create and no limit on how much you can type.</p>
 
   <h2>How to Type {N} Online</h2>
@@ -33,12 +35,13 @@ const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage'
   <h2>{N} Spelling Tips for Better Results</h2>
   <p>{D.tips}</p>
 
+  {D.words && D.words.length > 0 && <>
   <h2>{N} Words to Practise</h2>
   <p>Type the English spelling in the first column and compare the result with the second.</p>
   <div class="tbl-wrap"><table class="tbl">
     <thead><tr><th>Type this</th><th>You get</th><th>Meaning</th></tr></thead>
     <tbody>{D.words.map((w) => <tr><td>{w[0]}</td><td dir={L.rtl ? 'rtl' : 'ltr'}>{w[1]}</td><td>{w[2]}</td></tr>)}</tbody>
-  </table></div>
+  </table></div></>}
 
   <h2>{N} to English Translation</h2>
   <p>Switch to the {N} → English tab, paste your text and press Translate. Long text is split into small parts and translated one part at a time. Use full sentences with a full stop at the end for the best result. Machine translation is a quick guide to meaning, so have legal, medical and official documents checked by a person who knows both languages.</p>

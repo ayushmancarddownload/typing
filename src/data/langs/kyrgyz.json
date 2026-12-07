@@ -1,0 +1,32 @@
+{
+ "script": "Cyrillic",
+ "about": "Kyrgyz is the official language of Kyrgyzstan and is written in Cyrillic with special letters ң, ө and ү.",
+ "tips": "Use ng for ң, and try o and u variations for ө and ү. Words follow vowel harmony, so endings change with the last vowel.",
+ "words": [
+  [
+   "salam",
+   "салам",
+   "hello"
+  ],
+  [
+   "rakhmat",
+   "рахмат",
+   "thank you"
+  ],
+  [
+   "kyrgyzstan",
+   "Кыргызстан",
+   "Kyrgyzstan"
+  ],
+  [
+   "bishkek",
+   "Бишкек",
+   "Bishkek"
+  ],
+  [
+   "suu",
+   "суу",
+   "water"
+  ]
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "script": "Cyrillic",
+ "about": "Bulgarian is the language in which Cyrillic was first developed in the 9th century. It uses a 30-letter alphabet and has no noun cases.",
+ "tips": "Use zh for ж, sht for щ, ch for ч, sh for ш, yu for ю and ya for я. The letter ъ is often typed as a.",
+ "words": [
+  [
+   "zdravei",
+   "здравей",
+   "hello"
+  ],
+  [
+   "blagodarya",
+   "благодаря",
+   "thank you"
+  ],
+  [
+   "bulgaria",
+   "България",
+   "Bulgaria"
+  ],
+  [
+   "sofia",
+   "София",
+   "Sofia"
+  ],
+  [
+   "voda",
+   "вода",
+   "water"
+  ],
+  [
+   "kniga",
+   "книга",
+   "book"
+  ]
+ ]
+}

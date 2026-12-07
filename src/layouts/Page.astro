@@ -2,7 +2,8 @@
 import Base from './Base.astro';
 import Tool from '../components/Tool.astro';
 import LangGrid from '../components/LangGrid.astro';
-import langs from '../data/languages.json';
+import AuthorBox from '../components/AuthorBox.astro';
+import { langs } from '../lib/langs.js';
 const { lang } = Astro.props;
 const L = langs[lang];
 ---
@@ -13,6 +14,7 @@ const L = langs[lang];
   <main class="wrap main">
     <Tool lang={lang} />
     <slot />
+    <AuthorBox />
     <LangGrid exclude={lang} />
   </main>
 </Base>

@@ -1,0 +1,32 @@
+{
+ "script": "Arabic-based Sindhi script",
+ "about": "Sindhi is spoken in Sindh, Pakistan, and by Sindhi communities in India. In Pakistan it is written in an extended Arabic script with many extra letters, and the text runs right to left.",
+ "tips": "Sindhi has extra letters such as ڻ, ڏ, ڊ and ڙ. The tool chooses them from your spelling, so try different spellings of d, n and r when a word looks wrong.",
+ "words": [
+  [
+   "salam",
+   "سلام",
+   "greeting"
+  ],
+  [
+   "meharbani",
+   "مهرباني",
+   "thank you"
+  ],
+  [
+   "sindh",
+   "سنڌ",
+   "Sindh"
+  ],
+  [
+   "karachi",
+   "ڪراچي",
+   "Karachi"
+  ],
+  [
+   "pani",
+   "پاڻي",
+   "water"
+  ]
+ ]
+}

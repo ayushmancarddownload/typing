@@ -1,0 +1,32 @@
+{
+ "script": "Sinhala script",
+ "about": "Sinhala is the main language of Sri Lanka and is spoken by about 17 million people. Its script is very round, a style that developed from writing on palm leaves.",
+ "tips": "Use aa for ආ and ee for ඊ. Use capital letters for retroflex and aspirated sounds, such as T for ට, D for ඩ and N for ණ.",
+ "words": [
+  [
+   "ayubowan",
+   "ආයුබෝවන්",
+   "hello"
+  ],
+  [
+   "sinhala",
+   "සිංහල",
+   "Sinhala"
+  ],
+  [
+   "colombo",
+   "කොළඹ",
+   "Colombo"
+  ],
+  [
+   "watura",
+   "වතුර",
+   "water"
+  ],
+  [
+   "amma",
+   "අම්මා",
+   "mother"
+  ]
+ ]
+}

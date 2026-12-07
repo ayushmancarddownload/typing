@@ -1,0 +1,32 @@
+{
+ "script": "Cyrillic",
+ "about": "Belarusian is an East Slavic language written in Cyrillic. It has the letter ў, which stands for a short u sound, and it always writes the vowel sound the speaker hears.",
+ "tips": "Use u with a variation for ў, and zh, ch and sh for ж, ч and ш. Belarusian spelling follows pronunciation, so type words as you say them.",
+ "words": [
+  [
+   "pryvitanne",
+   "прывітанне",
+   "hello"
+  ],
+  [
+   "dziakuj",
+   "дзякуй",
+   "thank you"
+  ],
+  [
+   "belarus",
+   "Беларусь",
+   "Belarus"
+  ],
+  [
+   "minsk",
+   "Мінск",
+   "Minsk"
+  ],
+  [
+   "vada",
+   "вада",
+   "water"
+  ]
+ ]
+}

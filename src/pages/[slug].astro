@@ -1,7 +1,7 @@
 ---
 import Page from '../layouts/Page.astro';
 import LangArticle from '../components/LangArticle.astro';
-import langs from '../data/languages.json';
+import { langs } from '../lib/langs.js';
 export function getStaticPaths() {
   const done = ['hindi', 'telugu', 'tamil', 'nepali'];
   return Object.entries(langs)

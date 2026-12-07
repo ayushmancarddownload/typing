@@ -1,0 +1,37 @@
+{
+ "script": "Hiragana, Katakana and Kanji",
+ "about": "Japanese combines three scripts: hiragana, katakana and kanji. Typing in romaji lets you produce all of them with an English keyboard.",
+ "tips": "Type the sound in romaji, such as konnichiwa. Double the consonant for a small tsu (kitte for きって) and use n twice or nn for ん before a vowel. The tool suggests kanji for common words.",
+ "words": [
+  [
+   "konnichiwa",
+   "こんにちは",
+   "hello"
+  ],
+  [
+   "arigatou",
+   "ありがとう",
+   "thank you"
+  ],
+  [
+   "nihon",
+   "日本",
+   "Japan"
+  ],
+  [
+   "tokyo",
+   "東京",
+   "Tokyo"
+  ],
+  [
+   "mizu",
+   "水",
+   "water"
+  ],
+  [
+   "hon",
+   "本",
+   "book"
+  ]
+ ]
+}

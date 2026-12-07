@@ -1,0 +1,27 @@
+{
+ "script": "Devanagari",
+ "about": "Haryanvi is spoken in Haryana and parts of Delhi and western Uttar Pradesh. It is closely related to Hindi and is written in Devanagari.",
+ "tips": "This tool uses the Hindi engine. Type words phonetically and note that Haryanvi uses ण more often than Hindi, so use capital N for ण. Translation uses Hindi as the source language.",
+ "words": [
+  [
+   "ram ram",
+   "राम राम",
+   "greeting"
+  ],
+  [
+   "dhanyavad",
+   "धन्यवाद",
+   "thank you"
+  ],
+  [
+   "haryana",
+   "हरियाणा",
+   "Haryana"
+  ],
+  [
+   "rohtak",
+   "रोहतक",
+   "Rohtak"
+  ]
+ ]
+}

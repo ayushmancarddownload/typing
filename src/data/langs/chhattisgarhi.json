@@ -1,0 +1,32 @@
+{
+ "script": "Devanagari",
+ "about": "Chhattisgarhi is the main language of Chhattisgarh and belongs to the Eastern Hindi group. It is written in Devanagari and is used in folk songs, theatre and everyday speech.",
+ "tips": "This tool uses the Hindi engine because the script is the same. Type gadh as gadh for गढ़ using capital D or R, and check Chhattisgarhi word endings. Translation uses Hindi as the source language.",
+ "words": [
+  [
+   "johar",
+   "जोहार",
+   "greeting"
+  ],
+  [
+   "dhanyavad",
+   "धन्यवाद",
+   "thank you"
+  ],
+  [
+   "chhattisgarh",
+   "छत्तीसगढ़",
+   "Chhattisgarh"
+  ],
+  [
+   "raipur",
+   "रायपुर",
+   "Raipur"
+  ],
+  [
+   "pani",
+   "पानी",
+   "water"
+  ]
+ ]
+}

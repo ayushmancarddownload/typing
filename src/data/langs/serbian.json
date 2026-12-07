@@ -1,0 +1,37 @@
+{
+ "script": "Cyrillic",
+ "about": "Serbian is written in both Cyrillic and Latin script. This tool writes the Cyrillic alphabet, which has 30 letters and one letter for each sound.",
+ "tips": "Use lj for љ, nj for њ, dj for ђ, dz for џ and c with a variation for ћ. Serbian spelling follows pronunciation.",
+ "words": [
+  [
+   "zdravo",
+   "здраво",
+   "hello"
+  ],
+  [
+   "hvala",
+   "хвала",
+   "thank you"
+  ],
+  [
+   "srbija",
+   "Србија",
+   "Serbia"
+  ],
+  [
+   "beograd",
+   "Београд",
+   "Belgrade"
+  ],
+  [
+   "voda",
+   "вода",
+   "water"
+  ],
+  [
+   "knjiga",
+   "књига",
+   "book"
+  ]
+ ]
+}

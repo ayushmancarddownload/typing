@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import author from '../../data/author.json';
+import site from '../../data/site.json';
+const base = import.meta.env.BASE_URL;
+const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Person', name: author.name, jobTitle: author.role, worksFor: { '@type': 'Organization', name: 'exmppr' }, address: { '@type': 'PostalAddress', addressRegion: 'Chhattisgarh', addressCountry: 'IN' }, knowsAbout: author.expertise, alumniOf: ['Mahatma Gandhi Arts & Science College, Kharsia', 'Govt. ITI, Kharsia'], description: author.bio[0] });
+---
+<Base title={`${author.name} - ${author.role}`} description={`${author.name}, ${author.role}. ${author.bio[0]}`}>
+  <section class="hero small"><div class="wrap"><h1>Author Profile</h1></div></section>
+  <main class="wrap main">
+    <article class="card prose profile">
+      <div class="phead">
+        <div class="avatar big" aria-hidden="true">{author.initials}</div>
+        <div><h2>{author.name}</h2><p class="prole">{author.role}</p><p class="aloc">📍 {author.location}</p></div>
+      </div>
+      {author.bio.map((p) => <p>{p}</p>)}
+      <h2>Education</h2>
+      <ul>{author.education.map((e) => <li>{e}</li>)}</ul>
+      <h2>Expertise</h2>
+      <p class="tags">{author.expertise.map((e) => <span class="tag">{e}</span>)}</p>
+      <h2>Editorial responsibility</h2>
+      <p>{author.name} reviews the typing tools, the language pages and the guides on {site.name}. Pages are corrected when mistakes are found, and the date of the last review is shown on each page. To report a mistake write to <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.</p>
+      <p><a href={base + 'languages/'}>Browse all typing tools →</a></p>
+    </article>
+    <script type="application/ld+json" set:html={ld} />
+  </main>
+</Base>

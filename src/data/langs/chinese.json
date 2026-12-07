@@ -1,0 +1,37 @@
+{
+ "script": "Simplified Chinese characters",
+ "about": "Chinese is the most widely spoken native language in the world. Pinyin lets you write it with an English keyboard, and this tool outputs simplified characters.",
+ "tips": "Type pinyin without tone marks, such as nihao, and use the sound v or u for the vowel ü, as in nv for 女. Short, common words convert best, so type word by word.",
+ "words": [
+  [
+   "nihao",
+   "你好",
+   "hello"
+  ],
+  [
+   "xiexie",
+   "谢谢",
+   "thank you"
+  ],
+  [
+   "zhongguo",
+   "中国",
+   "China"
+  ],
+  [
+   "beijing",
+   "北京",
+   "Beijing"
+  ],
+  [
+   "shui",
+   "水",
+   "water"
+  ],
+  [
+   "shu",
+   "书",
+   "book"
+  ]
+ ]
+}

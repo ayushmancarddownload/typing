@@ -1,0 +1,32 @@
+{
+ "script": "Pashto script",
+ "about": "Pashto is spoken by tens of millions of people in Afghanistan and Pakistan. Its script is based on Arabic with extra letters such as ټ, ډ, ړ and ښ.",
+ "tips": "Try different spellings for the retroflex and special sounds, such as t, d, r and kh, because Pashto has extra letters that English does not distinguish. Words run right to left.",
+ "words": [
+  [
+   "salam",
+   "سلام",
+   "hello"
+  ],
+  [
+   "manana",
+   "مننه",
+   "thank you"
+  ],
+  [
+   "afghanistan",
+   "افغانستان",
+   "Afghanistan"
+  ],
+  [
+   "kabul",
+   "کابل",
+   "Kabul"
+  ],
+  [
+   "obo",
+   "اوبه",
+   "water"
+  ]
+ ]
+}

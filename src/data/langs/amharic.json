@@ -1,0 +1,27 @@
+{
+ "script": "Ge'ez (Ethiopic) script",
+ "about": "Amharic is the working language of Ethiopia and is written in the Ge'ez script, an abugida in which each symbol stands for a consonant and vowel together.",
+ "tips": "Type each syllable as consonant plus vowel, for example se-lam for ሰላም. The vowel changes the shape of the symbol, so a spelling such as ke, ku, ki, ka, kee, k, ko gives seven forms.",
+ "words": [
+  [
+   "selam",
+   "ሰላም",
+   "hello"
+  ],
+  [
+   "ameseginalehu",
+   "አመሰግናለሁ",
+   "thank you"
+  ],
+  [
+   "ityopya",
+   "ኢትዮጵያ",
+   "Ethiopia"
+  ],
+  [
+   "wuha",
+   "ውሃ",
+   "water"
+  ]
+ ]
+}

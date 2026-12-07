@@ -1,15 +1,15 @@
 {
   "name": "HindiTyping",
   "domain": "yourdomain.in",
-  "tagline": "Free Online Typing Tools - Hindi, Telugu, Tamil & Nepali",
-  "description": "Free online typing tools for Hindi, Telugu, Tamil and Nepali. Type in English letters, get your language instantly, and translate to English.",
+  "tagline": "Free Online Typing Tools for 50+ Languages",
+  "description": "Free online typing tools for 50+ languages including Hindi, Tamil, Telugu, Arabic and Russian. Type with English letters, translate to English, copy and download.",
   "nav": [
     {
-      "label": "Typing Tools",
+      "label": "Home",
       "path": ""
     },
     {
-      "label": "All Languages",
+      "label": "All Tools",
       "path": "languages/"
     },
     {
@@ -31,12 +31,20 @@
   "contactEmail": "support@yourdomain.in",
   "pages": [
     {
+      "label": "All Typing Tools",
+      "path": "languages/"
+    },
+    {
       "label": "Guides",
       "path": "guides/"
     },
     {
       "label": "About Us",
       "path": "about/"
+    },
+    {
+      "label": "Author: Niraj Sidar",
+      "path": "author/niraj-sidar/"
     },
     {
       "label": "Contact Us",

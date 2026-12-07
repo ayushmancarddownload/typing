@@ -1,0 +1,37 @@
+{
+ "script": "Arabic script",
+ "about": "Arabic is spoken by more than 300 million native speakers and is an official language in over 20 countries. It is written from right to left in a 28-letter script, and short vowels are normally left out.",
+ "tips": "Type the consonants and long vowels of the word, for example shukran. Use kh for خ, gh for غ, sh for ش and th for ث. Capital letters or numbers are sometimes used for emphatic sounds, so try variations.",
+ "words": [
+  [
+   "marhaba",
+   "مرحبا",
+   "hello"
+  ],
+  [
+   "shukran",
+   "شكرا",
+   "thank you"
+  ],
+  [
+   "salam",
+   "سلام",
+   "peace"
+  ],
+  [
+   "ahlan",
+   "أهلا",
+   "welcome"
+  ],
+  [
+   "misr",
+   "مصر",
+   "Egypt"
+  ],
+  [
+   "kitab",
+   "كتاب",
+   "book"
+  ]
+ ]
+}
