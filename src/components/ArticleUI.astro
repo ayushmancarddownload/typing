@@ -22,147 +22,105 @@ const extra = {
       box.dispatchEvent(new Event('input'));
       document.getElementById('tool').scrollIntoView({ behavior: 'smooth' });
     };
+    const h2s = () => [...art.querySelectorAll(':scope > h2')];
+    const faq = h2s().find((h) => /frequently asked/i.test(h.textContent));
+    faq?.classList.add('faq');
+    h2s().forEach((h) => {
+      if (!/how to/i.test(h.textContent)) return;
+      let n = h.nextElementSibling;
+      while (n && n.tagName !== 'H2' && n.tagName !== 'UL') n = n.nextElementSibling;
+      if (n?.tagName === 'UL') n.classList.add('stepper');
+    });
+    const add = (...nodes) => nodes.forEach((n) => (faq ? faq.before(n) : art.append(n)));
 
+    // Words table + quiz, post ke andar hi
     let words = JSON.parse(document.getElementById('aui-data').dataset.words);
-    const rows = [...art.querySelectorAll('.tbl tbody tr')];
+    let rows = [...art.querySelectorAll('.tbl tbody tr')];
     if (rows.length) words = rows.map((r) => [...r.cells].map((c) => c.textContent));
-
-    // Har h2 ka alag section card
-    const secs = [];
-    let cur;
-    [...art.children].forEach((n) => {
-      if (n.tagName === 'SCRIPT') return;
-      if (n.tagName === 'H2' || !cur) { cur = el('section', 'sec'); cur.id = 'sec-' + secs.length; secs.push(cur); art.insertBefore(cur, n); }
-      cur.appendChild(n);
-    });
-    art.classList.add('aui');
-    const title = (s) => s.querySelector('h2')?.textContent || '';
-
-    secs.forEach((s) => {
-      const t = title(s);
-      if (/how to/i.test(t)) s.querySelector('ul')?.classList.add('stepper');
-      if (/privacy/i.test(t)) s.classList.add('note');
-      // Bold se shuru hone wale paragraphs → cards
-      const bold = [...s.querySelectorAll(':scope > p')].filter((p) => p.firstElementChild?.tagName === 'B' && p.firstChild === p.firstElementChild);
-      if (bold.length > 1) { const g = el('div', 'tiles'); bold[0].before(g); g.append(...bold); }
-      // FAQ accordion
-      if (/frequently asked/i.test(t)) s.querySelectorAll(':scope > h3').forEach((h) => {
-        const d = el('details'), a = h.nextElementSibling;
-        d.name = 'faq';
-        h.before(d);
-        d.append(el('summary', '', h.textContent), a);
-        h.remove();
-      });
+    else if (words.length) {
+      const wrap = el('div', 'tbl-wrap'), table = el('table', 'tbl');
+      table.innerHTML = '<thead><tr><th>Type this</th><th>You get</th><th>Meaning</th></tr></thead><tbody></tbody>';
+      words.forEach((w) => { const tr = table.tBodies[0].insertRow(); w.forEach((v) => (tr.insertCell().textContent = v)); });
+      wrap.append(table);
+      add(el('h2', '', 'Words to practise'), wrap);
+      rows = [...table.tBodies[0].rows];
+    }
+    rows.forEach((r) => {
+      const w = r.cells[0].textContent;
+      r.cells[0].textContent = '';
+      r.cells[0].append(button('try', w + ' ▸', () => tryWord(w)));
     });
 
-    // Practice: word cards + quiz
     if (words.length > 2) {
-      const p = el('section', 'sec practice');
-      p.id = 'practice';
-      p.append(el('h2', '', 'Practice and quiz'), el('p', '', 'Tap a word to type it in the tool above.'));
-      const grid = el('div', 'words');
-      words.forEach(([en, native, mean]) => {
-        const b = button('word', '', () => tryWord(en));
-        const n = el('strong', '', native); n.dir = 'auto';
-        b.append(n, el('span', '', en), el('small', '', mean || ''));
-        grid.append(b);
-      });
       const quiz = el('div', 'quiz');
-      let i = 0, score = 0;
       const mix = (a) => a.map((v) => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map((x) => x[1]);
       const order = mix(words);
+      let i = 0, score = 0;
       const show = () => {
         quiz.textContent = '';
         if (i >= order.length) {
-          quiz.append(el('p', 'q', `Your score: ${score} / ${order.length}`), button('btn', 'Play again', () => { i = 0; score = 0; show(); }));
+          quiz.append(el('h3', '', `Your score: ${score} / ${order.length}`), button('btn', 'Play again', () => { i = 0; score = 0; show(); }));
           return;
         }
         const [en, native] = order[i];
-        const q = el('p', 'q', `Question ${i + 1} of ${order.length}: which spelling gives “${native}”?`);
-        const opts = el('div', 'opts');
-        const next = button('btn', 'Next', () => { i++; show(); });
+        const opts = el('div', 'opts'), result = el('p', 'result');
+        const next = button('btn', 'Next question', () => { i++; show(); });
         next.hidden = true;
-        const choices = mix([en, ...mix(words.map((w) => w[0]).filter((w) => w !== en)).slice(0, 3)]);
-        choices.forEach((c) => opts.append(button('opt', c, (e) => {
-          const ok = c === en;
-          if (ok) score++;
-          opts.querySelectorAll('button').forEach((b) => { b.disabled = true; if (b.textContent === en) b.classList.add('right'); });
-          if (!ok) (e.currentTarget as HTMLElement).classList.add('wrong');
-          next.hidden = false;
-        })));
-        quiz.append(q, opts, next);
+        mix([en, ...mix(words.map((w) => w[0]).filter((w) => w !== en)).slice(0, 3)]).forEach((c, n) => {
+          const b = button('opt', `${'ABCD'[n]}. ${c}`, () => {
+            if (c === en) score++; else b.classList.add('wrong');
+            opts.querySelectorAll('button').forEach((x) => { x.disabled = true; if (x.dataset.v === en) x.classList.add('right'); });
+            result.textContent = `Answer: type “${en}” to get “${native}”.`;
+            next.hidden = false;
+          });
+          b.dataset.v = c;
+          opts.append(b);
+        });
+        quiz.append(el('h3', '', `Question ${i + 1}: which spelling gives “${native}”?`), opts, result, next);
       };
       show();
-      p.append(grid, quiz);
-      const faq = secs.find((s) => /frequently asked/i.test(title(s)));
-      faq ? faq.before(p) : art.append(p);
+      add(el('h2', '', 'Practice quiz'), quiz);
     }
 
-    // Table of contents
-    const toc = el('nav', 'toc');
-    toc.setAttribute('aria-label', 'On this page');
-    toc.append(el('strong', '', 'On this page'));
-    const links = new Map();
-    art.querySelectorAll('.sec').forEach((s, n) => {
-      if (!n) return;
-      const a = el('a', '', title(s));
-      a.href = '#' + s.id;
-      links.set(s, a);
-      toc.append(a);
+    // Table of contents (post ke andar, intro ke baad)
+    const list = h2s().slice(1);
+    const toc = el('details', 'toc'), ol = el('ol');
+    toc.open = true;
+    list.forEach((h, n) => {
+      h.id = 'sec-' + (n + 1);
+      const li = el('li'), a = el('a', '', h.textContent);
+      a.href = '#' + h.id;
+      li.append(a);
+      ol.append(li);
     });
-    art.querySelector('.sec').after(toc);
-
-    // Reading progress, active chip, back-to-tool
-    const bar = el('div', 'aui-bar');
-    const up = button('aui-up', '↑ Typing box', () => document.getElementById('tool').scrollIntoView({ behavior: 'smooth' }));
-    document.body.append(bar, up);
-    const onScroll = () => {
-      const r = art.getBoundingClientRect();
-      const done = Math.min(1, Math.max(0, (innerHeight - r.top) / r.height));
-      bar.style.transform = `scaleX(${r.top < innerHeight ? done : 0})`;
-      up.classList.toggle('show', r.top < 100);
-      let active;
-      links.forEach((a, s) => { a.classList.remove('on'); if (s.getBoundingClientRect().top < 140) active = a; });
-      active?.classList.add('on');
-    };
-    addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
+    toc.append(el('summary', '', 'Table of contents'), ol);
+    list[0]?.before(toc);
   }
 </script>
 <style is:global>
-  .prose.card.aui { background:none; border:0; box-shadow:none; padding:0; display:flex; flex-direction:column; gap:16px; }
-  .aui .sec, .aui .toc { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:22px; }
-  .aui .sec > h2 { margin:0 0 12px; font-size:1.35rem; padding-left:12px; border-left:5px solid var(--amber); }
-  .aui #sec-0 { background:var(--teal-soft); }
-  .aui .note { background:var(--amber-soft); border-color:var(--amber); }
-  .aui .toc { display:flex; flex-wrap:wrap; gap:8px; }
-  .aui .toc strong { width:100%; }
-  .aui .toc a { padding:5px 12px; border-radius:999px; background:var(--teal-soft); font-size:.88rem; }
-  .aui .toc a.on { background:var(--teal); color:#fff; }
-  .aui ul.stepper { list-style:none; padding:0; counter-reset:s; }
-  .aui .stepper li { counter-increment:s; position:relative; padding:4px 0 12px 46px; }
-  .aui .stepper li::before { content:counter(s); position:absolute; left:0; top:2px; width:32px; height:32px; border-radius:50%; display:grid; place-items:center; background:var(--teal); color:#fff; font-weight:700; }
-  .aui .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin-bottom:12px; }
-  .aui .tiles p { margin:0; padding:14px; background:var(--bg); border-radius:var(--radius); border-top:3px solid var(--teal); }
-  .aui .tiles p > b:first-child { display:block; color:var(--teal-dark); }
-  .aui details { border:1px solid var(--line); border-radius:var(--radius); margin-bottom:8px; }
-  .aui summary { cursor:pointer; padding:12px 14px; font-weight:600; color:var(--teal-dark); }
-  .aui details[open] { background:var(--bg); }
-  .aui details p { padding:0 14px 12px; margin:0; }
-  .aui .words { display:grid; grid-template-columns:repeat(auto-fill,minmax(130px,1fr)); gap:10px; }
-  .aui .word, .aui .opt { font-family:var(--font-body); border:1.5px solid var(--line); background:var(--card); color:var(--text); border-radius:var(--radius); cursor:pointer; }
-  .aui .word { display:flex; flex-direction:column; align-items:center; padding:12px 8px; }
-  .aui .word:hover, .aui .opt:not(:disabled):hover { border-color:var(--teal); background:var(--teal-soft); }
-  .aui .word strong { font-size:1.4rem; color:var(--teal-dark); }
-  .aui .word small { color:var(--muted); }
-  .aui .quiz { margin-top:16px; padding:16px; background:var(--bg); border-radius:var(--radius); }
-  .aui .q { font-weight:600; }
-  .aui .opts { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:8px; margin-bottom:10px; }
-  .aui .opt { padding:10px; font-size:1rem; }
-  .aui .opt.right { background:#d9f5e4; border-color:var(--green); }
-  .aui .opt.wrong { background:#fde4e4; border-color:var(--coral); }
-  .aui-bar { position:fixed; inset:0 0 auto; height:4px; background:var(--amber); transform-origin:left; transform:scaleX(0); z-index:60; }
-  .aui-up { position:fixed; right:14px; bottom:14px; z-index:40; border:0; border-radius:999px; padding:10px 16px; background:var(--teal-dark); color:#fff; font-weight:600; cursor:pointer; display:none; }
-  .aui-up.show { display:block; }
-  @media (max-width:640px) { .aui .sec, .aui .toc { padding:14px; } }
+  #guide.prose { counter-reset:h; line-height:1.85; font-size:1.07rem; padding:clamp(16px,4vw,44px); }
+  #guide > * { max-width:760px; margin-left:auto; margin-right:auto; }
+  #guide > h2:first-child { font-size:clamp(1.5rem,4.5vw,2.05rem); color:var(--text); padding-bottom:12px; border-bottom:4px solid var(--amber); margin-bottom:18px; }
+  #guide > h2:not(:first-child) { counter-increment:h; font-size:1.45rem; margin-top:34px; margin-bottom:14px; padding:8px 14px; background:var(--teal-soft); border-left:6px solid var(--teal); border-radius:0 8px 8px 0; }
+  #guide > h2:not(:first-child)::before { content:counter(h) ". "; }
+  #guide h3 { font-size:1.15rem; margin-top:22px; margin-bottom:6px; color:var(--teal-dark); }
+  #guide > h2.faq ~ h3 { border-top:1px solid var(--line); padding-top:14px; }
+  #guide > h2.faq ~ h3::before { content:"Q. "; color:var(--amber); }
+  #guide p, #guide li { margin-bottom:12px; }
+  #guide li::marker { color:var(--teal); font-weight:700; }
+  #guide b { color:var(--teal-dark); background:linear-gradient(transparent 65%,var(--amber-soft) 65%); }
+  #guide ul.stepper { list-style:decimal; }
+  #guide .byline { color:var(--muted); font-size:.92rem; }
+  #guide .toc { border:1px solid var(--line); border-top:4px solid var(--teal); border-radius:8px; padding:12px 18px; margin-top:22px; background:var(--bg); }
+  #guide .toc summary { font-weight:700; cursor:pointer; }
+  #guide .toc ol { margin:10px 0 0; padding-left:22px; }
+  #guide .toc li { margin:0; }
+  #guide .tbl th, #guide .tbl td { border:1px solid var(--line); }
+  #guide .tbl th { background:var(--teal-dark); color:#fff; }
+  #guide .tbl tbody tr:nth-child(even) { background:var(--bg); }
+  #guide .try { border:0; background:none; padding:0; color:var(--teal); font:600 1rem var(--font-body); cursor:pointer; }
+  #guide .opts { display:flex; flex-direction:column; gap:6px; margin-bottom:10px; }
+  #guide .opt { text-align:left; padding:9px 14px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--text); font:1rem var(--font-body); cursor:pointer; }
+  #guide .opt.right { background:#d9f5e4; border-color:var(--green); }
+  #guide .opt.wrong { background:#fde4e4; border-color:var(--coral); }
 </style>
